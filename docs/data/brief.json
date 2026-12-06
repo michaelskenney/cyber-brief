@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T21:04:43.378803+00:00",
-  "period_searched": "November 27-December 5, 2026",
-  "incident_count": 15,
+  "generated_at": "2026-12-06T09:06:19.886089+00:00",
+  "period_searched": "November 22-December 6, 2026",
+  "incident_count": 11,
   "incidents": [
     {
       "id": "1",
@@ -56,72 +56,69 @@
     },
     {
       "id": "4",
-      "date": "Dec 3",
-      "date_sort": "2026-12-03",
-      "victim": "1Password",
-      "industry": "Cybersecurity / Password Management",
+      "date": "Dec 4",
+      "date_sort": "2026-12-04",
+      "victim": "OpenEMR (open-source electronic health record platform)",
+      "industry": "Healthcare / Health IT",
       "attacker": "Unknown — criminal likely",
       "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "An attacker compromised a single employee's corporate GitHub account, pivoted into 1Password's CI/CD environment, and pushed malicious code to back-end systems.",
-      "impact": "Source code, customer names and email addresses, non-secret account metadata, and a small number of authentication tokens were stolen; no customer vault data or passwords were accessed.",
-      "ongoing": "N",
+      "vector": "Attackers exploited newly disclosed OpenEMR vulnerabilities within 24 hours of public disclosure, using purpose-built tooling to steal database credentials and plant webshells.",
+      "impact": "Honeypots mimicking OpenEMR deployments were hit across five countries; the platform is used by an estimated 100,000 medical providers serving hundreds of millions of patients, and none of the exploited flaws yet appear in CISA's Known Exploited Vulnerabilities catalog.",
+      "ongoing": "Y",
       "severity": "high",
       "sources": [
-        "darkreading.com"
+        "cyberscoop.com"
       ]
     },
     {
       "id": "5",
-      "date": "Dec 2",
-      "date_sort": "2026-12-02",
-      "victim": "Users of Q-Dir and DesktopOK (SoftwareOK utilities)",
-      "industry": "Software / IT",
+      "date": "Dec 4",
+      "date_sort": "2026-12-04",
+      "victim": "American Bar Association",
+      "industry": "Legal / Professional Associations",
       "attacker": "Unknown",
       "attacker_origin": "unknown",
-      "motivation": "Espionage",
-      "vector": "Threat actors tampered with installers and updaters for the Q-Dir and DesktopOK utilities on SoftwareOK's official download and update channel, bundling a Python-based remote access trojan.",
-      "impact": "Devices updated through the trusted channel were silently infected with a RAT and, on some systems, a separate native backdoor giving attackers persistent command-and-control access and the ability to search for AI/ML software.",
+      "motivation": "Disruption",
+      "vector": "A sustained wave of AI-powered malicious traffic overwhelmed the American Bar Association's public website.",
+      "impact": "The ABA's website, used by 150,000 members to renew memberships and access services, has been down since November 24; the organization has not said whether sensitive data was breached or a ransom was demanded.",
       "ongoing": "Y",
-      "severity": "high",
+      "severity": "medium",
       "sources": [
-        "microsoft.com"
+        "therecord.media"
       ]
     },
     {
       "id": "6",
-      "date": "Dec 2",
-      "date_sort": "2026-12-02",
-      "victim": "BRED Banque Populaire",
-      "industry": "Financial Services / Banking",
-      "attacker": "Unknown — criminal likely",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Hackers breached BRED's systems, compromising personal identification information and international bank account numbers for a subset of customers.",
-      "impact": "Fewer than 3% of BRED's 1.7 million customers were affected; the bank suspended online banking and mobile app access and restricted certain transactions as a precaution, with no confirmed financial losses.",
-      "ongoing": "N",
-      "severity": "high",
+      "date": "Dec 3",
+      "date_sort": "2026-12-03",
+      "victim": "Texas Commission on Environmental Quality",
+      "industry": "Government / Environmental Regulation",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "An unspecified cyberattack disrupted IT systems and took down the website and phone lines at the Texas Commission on Environmental Quality.",
+      "impact": "Some agency systems and services remain unavailable while Texas Cyber Command and the agency investigate; officials have not said whether the incident involves ransomware.",
+      "ongoing": "Y",
+      "severity": "medium",
       "sources": [
-        "therecord.media",
-        "reuters.com",
-        "risky.biz"
+        "therecord.media"
       ]
     },
     {
       "id": "7",
-      "date": "Dec 2",
-      "date_sort": "2026-12-02",
-      "victim": "Accenture",
-      "industry": "IT Consulting",
-      "attacker": "Criminal gang — ransomware",
-      "attacker_origin": "criminal",
+      "date": "Dec 3",
+      "date_sort": "2026-12-03",
+      "victim": "myColorado app (Colorado state digital ID services)",
+      "industry": "Government / State Services",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
       "motivation": "Financial",
-      "vector": "The INC ransomware group claimed a breach of Accenture systems.",
-      "impact": "Accenture said the incident was limited to a single environment with no evidence of widespread impact to the company or client systems.",
-      "ongoing": "N",
-      "severity": "medium",
+      "vector": "Hackers caused a cybersecurity incident affecting Colorado's myColorado digital ID and state-services app.",
+      "impact": "An investigation found personal information for about 100,000 people was stolen; significant parts of the app remained unavailable even after a partial recovery effort.",
+      "ongoing": "Y",
+      "severity": "high",
       "sources": [
-        "risky.biz",
         "therecord.media"
       ]
     },
@@ -129,107 +126,21 @@
       "id": "8",
       "date": "Dec 2",
       "date_sort": "2026-12-02",
-      "victim": "LifeStance Health",
-      "industry": "Healthcare / Telehealth",
+      "victim": "IDScan.net (ID verification vendor)",
+      "industry": "Technology / Identity Verification",
       "attacker": "Criminal gang — data extortion",
       "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "A group calling itself Redwire stole patient data after compromising a third-party marketing tools vendor used by LifeStance.",
-      "impact": "Data belonging to 2.1 million patients was stolen, and the group emailed affected customers directly to pressure payment.",
-      "ongoing": "N",
-      "severity": "high",
+      "vector": "A breach at identity-verification vendor IDScan.net exposed digital driver's license scans, which were sold through a darknet identity-theft service.",
+      "impact": "More than 153 million U.S. and Canadian driver's license scans — including documents belonging to senior U.S. government officials — were exposed; the breach, first disclosed in September, is now the subject of a bipartisan congressional probe into data security at ID-verification firms.",
+      "ongoing": "Y",
+      "severity": "critical",
       "sources": [
-        "risky.biz"
+        "krebsonsecurity.com"
       ]
     },
     {
       "id": "9",
-      "date": "Dec 2",
-      "date_sort": "2026-12-02",
-      "victim": "Kyiv electric utility provider",
-      "industry": "Energy / Critical Infrastructure",
-      "attacker": "Russia — state-linked espionage group",
-      "attacker_origin": "russia",
-      "motivation": "Disruption",
-      "vector": "Russian hackers targeted the utility's networks in coordination with ongoing missile and drone strikes on Ukrainian energy infrastructure.",
-      "impact": "Targeting of the utility's systems coincides with physical attacks on Kyiv's power infrastructure, raising risk to grid operations during the campaign.",
-      "ongoing": "Y",
-      "severity": "high",
-      "sources": [
-        "risky.biz",
-        "therecord.media"
-      ]
-    },
-    {
-      "id": "10",
-      "date": "Dec 1",
-      "date_sort": "2026-12-01",
-      "victim": "Ghana banking sector (Fidelity Bank, Stanbic Bank, Access Bank, First Atlantic, GCB Bank)",
-      "industry": "Financial Services / Banking",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Disruption",
-      "vector": "Suspected AI-assisted \"agent swarm\" cyberattacks disrupted core banking and mobile-money transfer systems at multiple major banks.",
-      "impact": "Customers were unable to complete mobile wallet and interbank transfers for days across the country's largest banks, prompting the central bank to cut transaction limits; officials say the incidents were largely contained by December 1.",
-      "ongoing": "N",
-      "severity": "critical",
-      "sources": [
-        "darkreading.com"
-      ]
-    },
-    {
-      "id": "11",
-      "date": "Dec 1",
-      "date_sort": "2026-12-01",
-      "victim": "Foxconn",
-      "industry": "Electronics Manufacturing",
-      "attacker": "Criminal gang — data extortion",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "A data extortion group identified as White Armor claimed to have breached Foxconn systems and demanded a $15 million ransom.",
-      "impact": "Stolen data was posted to the group's dark web leak site; Foxconn says it identified and secured the compromised servers.",
-      "ongoing": "N",
-      "severity": "high",
-      "sources": [
-        "risky.biz"
-      ]
-    },
-    {
-      "id": "12",
-      "date": "Dec 1",
-      "date_sort": "2026-12-01",
-      "victim": "New Zealand Ministry of Foreign Affairs and Trade (trade platform)",
-      "industry": "Government",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Financial",
-      "vector": "Hackers breached a government trade platform that was being upgraded; the intrusion was detected during testing of the new system.",
-      "impact": "Attackers stole data on international delivery partners participating in the IDC program, including public contact information and bank account details.",
-      "ongoing": "N",
-      "severity": "medium",
-      "sources": [
-        "risky.biz"
-      ]
-    },
-    {
-      "id": "13",
-      "date": "Dec 1",
-      "date_sort": "2026-12-01",
-      "victim": "Over 400 organizations, including SoftBank, Harvard University and Mercell",
-      "industry": "Multiple sectors",
-      "attacker": "Unknown — criminal likely",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "A global hacking campaign dubbed React2Keys targeted exposed Node.js servers to harvest secrets, tokens and API keys.",
-      "impact": "More than 50,000 secrets, tokens and keys were stolen from over 400 organizations, with recovered exfiltration logs containing more than 1.9 million lines.",
-      "ongoing": "Y",
-      "severity": "high",
-      "sources": [
-        "risky.biz"
-      ]
-    },
-    {
-      "id": "14",
       "date": "Nov 30",
       "date_sort": "2026-11-30",
       "victim": "U.S. water and wastewater utilities; UK energy sector organizations",
@@ -246,20 +157,37 @@
       ]
     },
     {
-      "id": "15",
+      "id": "10",
       "date": "Nov 27",
       "date_sort": "2026-11-27",
-      "victim": "U.S. Air Force / Space Force (Cloud One platform)",
-      "industry": "Government / Defense",
+      "victim": "West Virginia state legislature; Alabama state pension plan administrator",
+      "industry": "Government / Public Pension Administration",
       "attacker": "Unknown",
       "attacker_origin": "unknown",
-      "motivation": "Espionage",
-      "vector": "Hackers infiltrated the Cloud One shared enterprise cloud environment used by the Air Force and Space Force.",
-      "impact": "The breach touched systems supporting air defense site statuses across 200 global locations, munitions and bomb/missile tracking, aircraft maintenance records and supply-chain logistics; officials say classified systems were isolated and unaffected.",
-      "ongoing": "N",
-      "severity": "high",
+      "motivation": "Unclear",
+      "vector": "Separate cyberattacks disrupted IT systems at the West Virginia state legislature and the organization managing Alabama's state pension plans.",
+      "impact": "The West Virginia legislature's website and IT systems were taken offline, and Alabama's pension administrator reported a cybersecurity incident; neither attacker nor method has been disclosed.",
+      "ongoing": "Y",
+      "severity": "medium",
       "sources": [
-        "darkreading.com"
+        "therecord.media"
+      ]
+    },
+    {
+      "id": "11",
+      "date": "Nov 22",
+      "date_sort": "2026-11-22",
+      "victim": "Texas Bar",
+      "industry": "Legal / Professional Associations",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "The Texas Bar took its website offline after detecting suspicious activity, following an earlier hack of its continuing-education platform.",
+      "impact": "The continuing-education breach exposed information on about 3,400 clients; the website was restored on December 3 after an 11-day outage.",
+      "ongoing": "N",
+      "severity": "low",
+      "sources": [
+        "therecord.media"
       ]
     }
   ]
