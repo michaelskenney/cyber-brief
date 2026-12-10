@@ -1,65 +1,254 @@
 {
-  "generated_at": "2026-12-09T21:07:25.705071+00:00",
-  "period_searched": "December 1-9, 2026",
-  "incident_count": 22,
+  "generated_at": "2026-12-10T09:11:11.751665+00:00",
+  "period_searched": "October 12 - December 10, 2026",
+  "incident_count": 40,
   "incidents": [
     {
       "id": "1",
-      "date": "Dec 9",
-      "date_sort": "2026-12-09",
-      "victim": "Woolworths Group",
-      "industry": "Retail",
+      "date": "Dec 10",
+      "date_sort": "2026-12-10",
+      "victim": "Australian businesses (multi-sector)",
+      "industry": "Multiple sectors",
       "attacker": "Unknown — criminal likely",
       "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "Customer database compromised and offered for sale on the dark web; website taken offline a second time this week after the initial breach.",
-      "impact": "Data on roughly 14 million customers — including rewards-program names, emails, phone numbers and card numbers — was stolen, and online shopping was suspended twice within a week.",
+      "vector": "Threat actors impersonate IT support staff via AI-generated Microsoft Teams calls and messages, convincing employees to install remote access tools.",
+      "impact": "Australia's ACSC reports some incidents progressed from initial contact to data theft via Microsoft 365, SharePoint and OneDrive in under 10 minutes.",
       "ongoing": "Y",
-      "severity": "critical",
+      "severity": "high",
       "sources": [
-        "risky.biz",
-        "Bloomberg"
+        "cyber.gov.au"
       ]
     },
     {
       "id": "2",
       "date": "Dec 9",
       "date_sort": "2026-12-09",
-      "victim": "Organizations running Microsoft IIS / ASP.NET (465+ organizations)",
+      "victim": "Organizations running Microsoft IIS / ASP.NET (cross-sector, global)",
       "industry": "Multiple / Cross-sector",
       "attacker": "Unknown — criminal likely",
       "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "Pre-authentication remote code execution via CVE-2026-142748 (\"NemesIIS\") in the ASP.NET runtime compilation pipeline on Microsoft IIS; a public proof-of-concept enabled rapid mass exploitation after Microsoft's Dec. 8 patch.",
-      "impact": "Huntress identified over 532 compromised servers across roughly 465 organizations within a day of disclosure, with attackers deploying cryptominers, stealing credentials and escalating privileges.",
+      "vector": "Mass, opportunistic exploitation of CVE-2026-142748 (\"NemesIIS\"), an unauthenticated remote code execution flaw in ASP.NET's dynamic compilation pipeline on Microsoft IIS, via crafted HTTP requests to the default WebAdmin page.",
+      "impact": "Hundreds of servers were compromised across multiple sectors and countries within a day of disclosure; attackers harvested ASP.NET machine keys for persistent re-access after patching and deployed web shells, Cobalt Strike, and custom implants, with over 1.1 million internet-exposed instances potentially vulnerable.",
       "ongoing": "Y",
       "severity": "critical",
       "sources": [
-        "The Record",
+        "CrowdStrike",
+        "CISA",
         "SANS Internet Storm Center",
+        "The Record",
         "Dark Reading"
       ]
     },
     {
       "id": "3",
-      "date": "Dec 6",
-      "date_sort": "2026-12-06",
-      "victim": "LG Energy Solution",
-      "industry": "Battery Manufacturing",
-      "attacker": "Criminal gang — ransomware",
+      "date": "Dec 9",
+      "date_sort": "2026-12-09",
+      "victim": "400+ organizations worldwide (incl. SoftBank, Harvard University, Mercell)",
+      "industry": "Multiple sectors (technology, education, government procurement)",
+      "attacker": "Unknown — criminal likely",
       "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Suspected ransomware attack against production and IT systems.",
-      "impact": "The battery maker suspended operations at all 15 of its global facilities; 7 have since resumed production.",
+      "motivation": "Unclear",
+      "vector": "An AI-powered \"React2Keys\" campaign scanned for and exploited exposed Node.js servers to harvest secrets, tokens and API keys.",
+      "impact": "More than 50,000 secrets, tokens and API keys were stolen from over 400 organizations worldwide.",
       "ongoing": "Y",
       "severity": "critical",
       "sources": [
-        "Bloomberg",
         "risky.biz"
       ]
     },
     {
       "id": "4",
+      "date": "Dec 9",
+      "date_sort": "2026-12-09",
+      "victim": "Unnamed UK company (industrial control devices)",
+      "industry": "Industrial / Critical Infrastructure",
+      "attacker": "Iran — state-directed offensive cyber operation",
+      "attacker_origin": "iran",
+      "motivation": "Disruption",
+      "vector": "Iranian state actors conducted an offensive cyber operation against industrial control devices, formally attributed by the UK government.",
+      "impact": "The UK confirmed at least one UK company's operations were disrupted in a July 2026 attack now formally attributed to Iranian state actors.",
+      "ongoing": "N",
+      "severity": "high",
+      "sources": [
+        "Reuters"
+      ]
+    },
+    {
+      "id": "5",
+      "date": "Dec 9",
+      "date_sort": "2026-12-09",
+      "victim": "Thomson Reuters",
+      "industry": "Media / News",
+      "attacker": "China — state-suspected espionage group",
+      "attacker_origin": "china",
+      "motivation": "Espionage",
+      "vector": "Canadian cybersecurity officials alleged reconnaissance, exploitation and exfiltration activity against Reuters systems dating to 2024.",
+      "impact": "Reuters investigated the government notification and says it found no evidence of a breach; the allegation remains unconfirmed by the company.",
+      "ongoing": "N",
+      "severity": "low",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "6",
+      "date": "Dec 8",
+      "date_sort": "2026-12-08",
+      "victim": "Organizations running on-premises Microsoft Exchange Server",
+      "industry": "Multiple / Cross-sector",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "Active exploitation of CVE-2026-145693, a zero-day cross-site-scripting flaw in Outlook Web Access triggered by viewing a specially crafted email.",
+      "impact": "Attackers can read or send mail as the victim once the message is viewed; no permanent fix exists yet, and out-of-support Exchange 2016/2019 servers will not receive one.",
+      "ongoing": "Y",
+      "severity": "high",
+      "sources": [
+        "CrowdStrike",
+        "Krebs on Security"
+      ]
+    },
+    {
+      "id": "7",
+      "date": "Dec 8",
+      "date_sort": "2026-12-08",
+      "victim": "Azure API Management customers (Classic Developer/Basic/Standard/Premium tiers)",
+      "industry": "Cloud / IT Infrastructure",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "Active exploitation of CVE-2026-139934, a critical elevation-of-privilege flaw (CVSS 9.8) in Azure API Management allowing unauthenticated privilege escalation.",
+      "impact": "Attackers accessed API credentials and secrets stored in or referenced by the gateway; Microsoft fixed the underlying platform issue, but exposed credentials remain valid until customers rotate them, risking lateral access to downstream systems.",
+      "ongoing": "Y",
+      "severity": "critical",
+      "sources": [
+        "CrowdStrike",
+        "Krebs on Security"
+      ]
+    },
+    {
+      "id": "8",
+      "date": "Dec 8",
+      "date_sort": "2026-12-08",
+      "victim": "Cryptocurrency users (individuals)",
+      "industry": "Cryptocurrency / Financial Services",
+      "attacker": "Criminal gang — financially motivated",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "A fake-CAPTCHA (\"ClickFix\") page tricks victims into pasting a PowerShell command that installs a malicious browser extension and configures the legitimate AI coding agent OpenCode to run attacker-supplied tasks.",
+      "impact": "The extension steals browser cookies, screenshots and history, while the AI task runner autonomously stages and exfiltrates system and cookie data on an hourly schedule.",
+      "ongoing": "Y",
+      "severity": "medium",
+      "sources": [
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "9",
+      "date": "Dec 8",
+      "date_sort": "2026-12-08",
+      "victim": "Megaport / Latitude.sh",
+      "industry": "Cloud Infrastructure / Telecommunications",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "A security incident disrupted services at cloud infrastructure provider Latitude.sh.",
+      "impact": "Customer virtual-machine access was suspended and parent company Megaport halted share trading mid-session; bare-metal services were unaffected.",
+      "ongoing": "Y",
+      "severity": "high",
+      "sources": [
+        "Reuters"
+      ]
+    },
+    {
+      "id": "10",
+      "date": "Dec 8",
+      "date_sort": "2026-12-08",
+      "victim": "Hyundai Card",
+      "industry": "Financial Services / Automotive Finance",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "Exploitation of a vulnerability in a public-facing company webpage used by merchants to check point-accumulation rates.",
+      "impact": "Data belonging to 800,000 merchants was stolen from Hyundai's credit card division; the incident remains under investigation.",
+      "ongoing": "Y",
+      "severity": "high",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "11",
+      "date": "Dec 8",
+      "date_sort": "2026-12-08",
+      "victim": "Australia Post",
+      "industry": "Postal / Logistics",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "Breach of an undisclosed internal system; intrusion method not disclosed.",
+      "impact": "Personal data of 5 million customers and 335,000 current and former employees was stolen; no financial details were reportedly included.",
+      "ongoing": "N",
+      "severity": "high",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "12",
+      "date": "Dec 8",
+      "date_sort": "2026-12-08",
+      "victim": "AGCO (PTx precision agriculture business)",
+      "industry": "Agricultural Equipment Manufacturing",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Disruption",
+      "vector": "Unauthorized third-party access to production and manufacturing systems, first detected Nov. 15 and still disrupting operations.",
+      "impact": "Order fulfillment delays continue at affected PTx facilities; this is the company's second production-disrupting cyber incident after a 2022 ransomware attack.",
+      "ongoing": "Y",
+      "severity": "high",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "13",
+      "date": "Dec 8",
+      "date_sort": "2026-12-08",
+      "victim": "Interac",
+      "industry": "Financial Services / Payments",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "An AI-assisted security breach disclosed by the Canadian payments provider without technical details.",
+      "impact": "Scope and data impact have not been publicly detailed.",
+      "ongoing": "Y",
+      "severity": "medium",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "14",
+      "date": "Dec 7",
+      "date_sort": "2026-12-07",
+      "victim": "Portugal Ministry of Justice (and government portals in Czechia, Andorra, Ecuador)",
+      "industry": "Government",
+      "attacker": "Unknown — hacktivist group",
+      "attacker_origin": "unknown",
+      "motivation": "Political",
+      "vector": "Defacement of government web pages.",
+      "impact": "23 Portuguese Justice Ministry websites were defaced; the same group defaced government portals in Czechia, Andorra and Ecuador.",
+      "ongoing": "N",
+      "severity": "low",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "15",
       "date": "Dec 6",
       "date_sort": "2026-12-06",
       "victim": "Nestlé",
@@ -67,8 +256,8 @@
       "attacker": "Criminal gang — ransomware",
       "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "Ransomware/data-extortion intrusion by the Emperador gang, which uses a custom bring-your-own-vulnerable-driver tool (SystemKiller) to disable security software from 30+ vendors.",
-      "impact": "Emperador is threatening to publish Nestlé's internal files — financial, employee, customer and SAP-related data — unless an $80 million ransom is paid; Nestlé says production is unaffected. The gang has claimed over 60 victims worldwide since emerging in August.",
+      "vector": "The Emperador ransomware/data-extortion gang used a custom bring-your-own-vulnerable-driver tool (SystemKiller) to disable security software from 30+ vendors before stealing data.",
+      "impact": "Emperador is threatening to publish Nestlé's financial, employee, customer and SAP-related files unless an $80 million ransom is paid; Nestlé says production is unaffected. The gang has claimed more than 60 victims worldwide since emerging in August.",
       "ongoing": "Y",
       "severity": "critical",
       "sources": [
@@ -77,16 +266,16 @@
       ]
     },
     {
-      "id": "5",
+      "id": "16",
       "date": "Dec 6",
       "date_sort": "2026-12-06",
-      "victim": "Transnet (South African port terminals)",
-      "industry": "Transportation / Logistics",
-      "attacker": "Unknown — criminal likely",
+      "victim": "Clinique Bizet (Paris)",
+      "industry": "Healthcare",
+      "attacker": "Criminal gang — ransomware",
       "attacker_origin": "criminal",
-      "motivation": "Disruption",
-      "vector": "Malware attack against IT systems supporting port terminal operations.",
-      "impact": "State-owned logistics operator Transnet suspended operations at five port terminals and declared force majeure amid delays and congestion.",
+      "motivation": "Financial",
+      "vector": "A ransomware group encrypted the private clinic's IT network and demanded payment.",
+      "impact": "More than 150 surgical operations were canceled; French authorities opened an investigation.",
       "ongoing": "Y",
       "severity": "critical",
       "sources": [
@@ -94,61 +283,76 @@
       ]
     },
     {
-      "id": "6",
+      "id": "17",
+      "date": "Dec 6",
+      "date_sort": "2026-12-06",
+      "victim": "New York City Employees' Retirement System (NYCERS)",
+      "industry": "Government / Public Pension",
+      "attacker": "Criminal gang — ransomware",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "A ransomware attack against a third-party vendor holding NYCERS member data.",
+      "impact": "The INC ransomware gang claimed theft of names, addresses, Social Security numbers and other data belonging to NYCERS' 430,000 active members and retirees.",
+      "ongoing": "Y",
+      "severity": "high",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "18",
+      "date": "Dec 6",
+      "date_sort": "2026-12-06",
+      "victim": "ExtendThemes customers (WordPress sites)",
+      "industry": "Web Software",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "Attackers breached WordPress plugin/theme developer ExtendThemes and planted malicious JavaScript in a notification banner shipped to all installations, creating hidden admin accounts.",
+      "impact": "A supply-chain attack reached every site running ExtendThemes' products before WordPress removed all of the vendor's plugins and themes from its repository.",
+      "ongoing": "N",
+      "severity": "medium",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "19",
+      "date": "Dec 6",
+      "date_sort": "2026-12-06",
+      "victim": "LG Energy Solution",
+      "industry": "Battery Manufacturing",
+      "attacker": "Criminal gang — ransomware",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "A suspected ransomware attack against production and IT systems.",
+      "impact": "Battery production was suspended at all 15 of the company's global facilities; 7 have since resumed operations.",
+      "ongoing": "Y",
+      "severity": "critical",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "20",
       "date": "Dec 5",
       "date_sort": "2026-12-05",
       "victim": "HashiCorp",
       "industry": "Software / DevOps Tooling",
       "attacker": "Unknown",
       "attacker_origin": "unknown",
-      "motivation": "IP theft",
-      "vector": "Two compromised CI/CD bot accounts pushed probe branches into HashiCorp's GitHub repositories, triggering build workflows that exposed stored secrets.",
-      "impact": "Credential theft was confirmed in at least six repositories (Vault, Packer, developer portal, and the AWS/Google/Azure Terraform providers); HashiCorp restricted new software releases and is rotating potentially exposed credentials while assessing whether the intrusion continued beyond GitHub.",
+      "motivation": "Unclear",
+      "vector": "Two compromised CI/CD bot accounts pushed branches containing secret-stealing GitHub Actions workflows into HashiCorp's repositories to trigger build workflows and harvest secrets.",
+      "impact": "Credential theft was confirmed in at least six repositories (Vault, Packer, its developer portal, and the AWS/Google/Azure Terraform providers); HashiCorp restricted new releases and is rotating potentially exposed credentials.",
       "ongoing": "Y",
       "severity": "high",
       "sources": [
-        "CyberScoop",
         "SANS Internet Storm Center",
-        "Aikido"
+        "CyberScoop"
       ]
     },
     {
-      "id": "7",
-      "date": "Dec 5",
-      "date_sort": "2026-12-05",
-      "victim": "UN Refugee Agency (UNHCR)",
-      "industry": "International Organization / Nonprofit",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Unclear",
-      "vector": "Exploitation of a vulnerability in UNHCR's refugee health information platform.",
-      "impact": "Personal and medical information of more than 660,000 refugees across 11 countries was stolen.",
-      "ongoing": "N",
-      "severity": "critical",
-      "sources": [
-        "risky.biz"
-      ]
-    },
-    {
-      "id": "8",
-      "date": "Dec 5",
-      "date_sort": "2026-12-05",
-      "victim": "US county jail software providers (Prodigy Solutions, Tech Friends, and an unidentified third vendor)",
-      "industry": "Government / Corrections Technology",
-      "attacker": "Iran — state-directed hacktivist proxies",
-      "attacker_origin": "iran",
-      "motivation": "Political",
-      "vector": "Breach of three software providers used by US county jails.",
-      "impact": "Attackers leaked 130 GB of data — including inmate phone calls, body-camera footage and warrant data — and sent bomb threats to inmate tablets.",
-      "ongoing": "N",
-      "severity": "critical",
-      "sources": [
-        "Reuters",
-        "risky.biz"
-      ]
-    },
-    {
-      "id": "9",
+      "id": "21",
       "date": "Dec 5",
       "date_sort": "2026-12-05",
       "victim": "Liberty Mutual",
@@ -156,35 +360,51 @@
       "attacker": "Criminal gang — data extortion",
       "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "Breach originating at a third-party marketing tools vendor.",
-      "impact": "A group calling itself Redwire emailed Liberty Mutual customers directly after the insurer refused to pay a ransom demand.",
+      "vector": "Breach originating at a compromised third-party marketing-tools vendor.",
+      "impact": "A group calling itself \"Redwire\" emailed Liberty Mutual customers directly after the insurer refused to pay a ransom demand.",
       "ongoing": "Y",
       "severity": "high",
       "sources": [
-        "risky.biz",
-        "BleepingComputer"
-      ]
-    },
-    {
-      "id": "10",
-      "date": "Dec 4",
-      "date_sort": "2026-12-04",
-      "victim": "Australia Post",
-      "industry": "Postal / Logistics",
-      "attacker": "Unknown — criminal likely",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Breach of an undisclosed internal system; intrusion method not disclosed by the organization.",
-      "impact": "Personal data of 5 million customers (names, addresses, emails) and 335,000 current/former employees (including salary and retirement-fund details) was exposed, raising the risk of targeted social-engineering follow-up attacks.",
-      "ongoing": "N",
-      "severity": "high",
-      "sources": [
-        "The Record",
         "risky.biz"
       ]
     },
     {
-      "id": "11",
+      "id": "22",
+      "date": "Dec 4",
+      "date_sort": "2026-12-04",
+      "victim": "Woolworths",
+      "industry": "Retail",
+      "attacker": "Criminal gang — data extortion",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "Attackers breached Woolworths' systems and obtained its customer database, which was then listed for sale on the dark web.",
+      "impact": "Data on 14 million customers was exposed; Woolworths suspended online shopping operations to investigate and remediate.",
+      "ongoing": "Y",
+      "severity": "critical",
+      "sources": [
+        "risky.biz",
+        "Bloomberg"
+      ]
+    },
+    {
+      "id": "23",
+      "date": "Dec 4",
+      "date_sort": "2026-12-04",
+      "victim": "WHI Holdings",
+      "industry": "HR Software / Technology",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "An undisclosed cyberattack hit the company shortly before its planned IPO pricing.",
+      "impact": "WHI Holdings pulled its Tokyo Stock Exchange IPO to focus on incident response.",
+      "ongoing": "Y",
+      "severity": "medium",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "24",
       "date": "Dec 4",
       "date_sort": "2026-12-04",
       "victim": "Korea Development Bank",
@@ -193,17 +413,85 @@
       "attacker_origin": "criminal",
       "motivation": "Financial",
       "vector": "Breach disclosed Dec. 4; intrusion method not disclosed.",
-      "impact": "The state-run bank's compromise is one of four financial-sector breaches to hit South Korea, Hong Kong and Singapore within days, prompting regional regulators to urge heightened fraud monitoring and customer vigilance.",
+      "impact": "The state-run bank's compromise is one of a cluster of breaches hitting Asian financial institutions this quarter.",
       "ongoing": "N",
-      "severity": "high",
+      "severity": "medium",
       "sources": [
         "Dark Reading"
       ]
     },
     {
-      "id": "12",
+      "id": "25",
+      "date": "Dec 3",
+      "date_sort": "2026-12-03",
+      "victim": "DoorDash",
+      "industry": "Food Delivery / Technology",
+      "attacker": "Criminal gang — data extortion",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "Breach of DoorDash systems exposing customer contact data; a group calling itself \"The Cabal\" claimed credit.",
+      "impact": "274 million users had names, emails, phone numbers and drop-off locations exposed; the stolen data was published and indexed on Have I Been Pwned.",
+      "ongoing": "N",
+      "severity": "critical",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "26",
+      "date": "Dec 3",
+      "date_sort": "2026-12-03",
+      "victim": "Democratic Party for the People (Japan)",
+      "industry": "Political Organization",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "Attackers exploited a flaw in a newly introduced membership registration form to pose as existing members and access personal information.",
+      "impact": "Personal information of nearly 900 members and supporters was stolen, including names, birthdates, addresses, phone numbers and email addresses.",
+      "ongoing": "N",
+      "severity": "medium",
+      "sources": [
+        "therecord.media"
+      ]
+    },
+    {
+      "id": "27",
       "date": "Dec 2",
       "date_sort": "2026-12-02",
+      "victim": "IDScan.net (and downstream individuals)",
+      "industry": "Identity Verification Services",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "Data believed siphoned from the identity-verification company and resold via a dark-web identity-theft service.",
+      "impact": "Digital scans of more than 153 million U.S. and Canadian driver's licenses were exposed and offered for sale, prompting a congressional inquiry into ID-verification vendors.",
+      "ongoing": "Y",
+      "severity": "high",
+      "sources": [
+        "Krebs on Security"
+      ]
+    },
+    {
+      "id": "28",
+      "date": "Dec 2",
+      "date_sort": "2026-12-02",
+      "victim": "Project Gutenberg",
+      "industry": "Nonprofit / Digital Publishing",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Disruption",
+      "vector": "An unspecified hack took the free e-book portal offline.",
+      "impact": "The site was down for about a week before being restored; no data-loss details were disclosed.",
+      "ongoing": "N",
+      "severity": "low",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "29",
+      "date": "Dec 1",
+      "date_sort": "2026-12-01",
       "victim": "Munich Re",
       "industry": "Insurance / Reinsurance",
       "attacker": "Unknown",
@@ -218,25 +506,7 @@
       ]
     },
     {
-      "id": "13",
-      "date": "Nov 30",
-      "date_sort": "2026-11-30",
-      "victim": "DoorDash",
-      "industry": "Food Delivery / Technology",
-      "attacker": "Criminal gang — data extortion",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "AI-assisted exploitation of a vulnerability to breach DoorDash's network.",
-      "impact": "Contact information — names, emails, phone numbers and drop-off locations — for 274 million users was stolen; a group calling itself \"The Cabal\" claimed credit, and the data was indexed by Have I Been Pwned.",
-      "ongoing": "N",
-      "severity": "critical",
-      "sources": [
-        "risky.biz",
-        "Have I Been Pwned"
-      ]
-    },
-    {
-      "id": "14",
+      "id": "30",
       "date": "Nov 30",
       "date_sort": "2026-11-30",
       "victim": "Octopus Cards (Hong Kong), Azalea Investment Management and UOB-Kay Hian (Singapore)",
@@ -253,95 +523,145 @@
       ]
     },
     {
-      "id": "15",
-      "date": "Nov 26",
-      "date_sort": "2026-11-26",
-      "victim": "International Bancshares Corporation (International Bank of Commerce)",
-      "industry": "Banking / Financial Services",
-      "attacker": "Unknown — criminal likely",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Social engineering — attacker impersonated company personnel to a bank employee to gain access to an offsite cloud account holding bank records.",
-      "impact": "Customer names, account numbers, addresses, Social Security numbers and government IDs were exfiltrated Nov. 25-26; the attacker then demanded payment to avoid public disclosure.",
-      "ongoing": "Y",
-      "severity": "critical",
+      "id": "31",
+      "date": "Nov 30",
+      "date_sort": "2026-11-30",
+      "victim": "Fortra (Cobalt Strike)",
+      "industry": "Cybersecurity Software",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "An AI-driven cyberattack against Fortra's Cobalt Strike licensing and distribution infrastructure.",
+      "impact": "Fortra revoked all Cobalt Strike license keys and took its download server offline for over a week; the company says no customer data or download packages were compromised and has reissued new 4.13.1 licenses.",
+      "ongoing": "N",
+      "severity": "medium",
       "sources": [
-        "The Record"
-      ]
-    },
-    {
-      "id": "16",
-      "date": "Nov 24",
-      "date_sort": "2026-11-24",
-      "victim": "US federal agencies (State, Treasury, Defense, Transportation, Justice, Agriculture; FBI, CIA, US Courts)",
-      "industry": "Government",
-      "attacker": "China — state-suspected espionage group",
-      "attacker_origin": "china",
-      "motivation": "Espionage",
-      "vector": "Multiple intrusions across federal civilian networks; the State Department breach targeted its SHIFTS diplomat payment system, reportedly using AI-assisted tooling.",
-      "impact": "The State Department took its diplomat payment system offline for two weeks; CISA says it is responding to numerous AI-backed intrusions across federal civilian agencies, joining Treasury, Defense, Transportation, Justice and Agriculture, as well as the FBI, CIA and US Courts, as agencies hit in recent weeks.",
-      "ongoing": "Y",
-      "severity": "critical",
-      "sources": [
-        "The Record",
+        "Dark Reading",
         "risky.biz"
       ]
     },
     {
-      "id": "17",
-      "date": "Nov 18",
-      "date_sort": "2026-11-18",
-      "victim": "Equinor and Skagerak Energi",
-      "industry": "Energy",
+      "id": "32",
+      "date": "Nov 29",
+      "date_sort": "2026-11-29",
+      "victim": "NHN Cloud",
+      "industry": "Cloud Services",
       "attacker": "Unknown",
       "attacker_origin": "unknown",
       "motivation": "Unclear",
-      "vector": "Exploitation of CVE-2026-139934, a critical elevation-of-privilege flaw in Azure API Management, to access stored secrets, access tokens and named values.",
-      "impact": "Norway's National Security Authority linked an attack on Equinor's IT systems to the APIM flaw and identified Skagerak Energi as also affected; the full extent of exploitation and data accessed remains unclear, and CISA has since added the vulnerability to its Known Exploited Vulnerabilities catalog.",
+      "vector": "Attackers exploited an NVIDIA GPU driver vulnerability to breach the South Korean cloud provider's Gwangju data center.",
+      "impact": "The company found evidence of external communication from compromised systems but has not identified data theft; the affected region hosts South Korea's National AI Data Center.",
+      "ongoing": "N",
+      "severity": "medium",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "33",
+      "date": "Nov 26",
+      "date_sort": "2026-11-26",
+      "victim": "International Bancshares Corporation (International Bank of Commerce)",
+      "industry": "Banking / Financial Services",
+      "attacker": "Criminal gang — data extortion",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "Social engineering impersonating company personnel to gain unauthorized access to an offsite cloud account holding bank records.",
+      "impact": "Customer names, account numbers, addresses, Social Security numbers and government IDs were exfiltrated Nov. 25-26; the attacker then demanded payment to avoid public disclosure.",
       "ongoing": "Y",
       "severity": "critical",
       "sources": [
-        "Dark Reading",
-        "CrowdStrike"
+        "therecord.media"
       ]
     },
     {
-      "id": "18",
-      "date": "Nov 15",
-      "date_sort": "2026-11-15",
-      "victim": "AGCO Corporation (PTx precision agriculture business)",
-      "industry": "Agricultural Equipment Manufacturing",
+      "id": "34",
+      "date": "Nov 24",
+      "date_sort": "2026-11-24",
+      "victim": "U.S. Department of State (SHIFTS payment system)",
+      "industry": "Government",
       "attacker": "Unknown",
       "attacker_origin": "unknown",
       "motivation": "Unclear",
-      "vector": "Unauthorized third-party access to PTx business and manufacturing systems, detected Nov. 15.",
-      "impact": "Operations at certain PTx facilities were disrupted and order fulfillment delayed; AGCO disclosed in an SEC Form 8-K that the incident is reasonably likely to have a material impact on Q4 and full-year 2026 results.",
-      "ongoing": "Y",
+      "vector": "Exploitation of an unspecified vulnerability in the Secure HTTP Internet File Transfer System (SHIFTS), used by embassies to distribute diplomat pay and housing funds.",
+      "impact": "The payment system was taken offline for more than two weeks after \"potentially inappropriate activity\" was identified; the Department says sensitive information was protected and the vulnerability has since been patched.",
+      "ongoing": "N",
       "severity": "high",
       "sources": [
-        "SEC EDGAR (Form 8-K)"
+        "therecord.media",
+        "risky.biz"
       ]
     },
     {
-      "id": "19",
+      "id": "35",
+      "date": "Nov 22",
+      "date_sort": "2026-11-22",
+      "victim": "~80 major US newspapers (subscription payment pages)",
+      "industry": "Media / Publishing",
+      "attacker": "Criminal gang — financially motivated",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "A Magecart-style web skimmer was hidden inside a shared Naviga payment widget used across subscription payment pages.",
+      "impact": "Payment card data was likely harvested from readers subscribing on roughly 80 major US news sites between Nov. 13 and Nov. 22 before the skimmer was spotted and removed.",
+      "ongoing": "N",
+      "severity": "high",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "36",
+      "date": "Nov 20",
+      "date_sort": "2026-11-20",
+      "victim": "Bitcoin mining services (initially Latin America, later global)",
+      "industry": "Cryptocurrency / Infrastructure",
+      "attacker": "Criminal gang — financially motivated",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "A threat actor broadcast incorrect BGP routes to hijack traffic from Bitcoin mining pools, tricking rigs into sending computed work to attacker-controlled servers.",
+      "impact": "Mining rewards were diverted to the attacker's infrastructure across multiple mining services, initially in Latin America before spreading to other continents.",
+      "ongoing": "Y",
+      "severity": "medium",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "37",
       "date": "Nov 13",
       "date_sort": "2026-11-13",
       "victim": "South Korean financial institutions",
       "industry": "Financial Services",
-      "attacker": "Unknown",
+      "attacker": "Unknown — criminal likely",
       "attacker_origin": "unknown",
-      "motivation": "Financial",
-      "vector": "Exploitation via the ARTEX agentic attack framework, which the FBI warned on Nov. 13 was being used to compromise organizations across multiple critical infrastructure sectors.",
-      "impact": "Personal information of roughly 67,000 people was exposed in a campaign against South Korean financial institutions; some intrusions went from first contact to privileged access in under three hours.",
+      "motivation": "Unclear",
+      "vector": "Multiple actors used the open-source ARTEX agentic offensive AI framework to automate reconnaissance and exploitation against financial-sector targets.",
+      "impact": "Approximately 67,000 people had personal information exposed; the FBI has separately warned the framework has been used against financial services, government and healthcare targets since August 2026.",
       "ongoing": "Y",
       "severity": "high",
       "sources": [
-        "Recorded Future",
-        "FBI"
+        "Recorded Future"
       ]
     },
     {
-      "id": "20",
+      "id": "38",
+      "date": "Oct 15",
+      "date_sort": "2026-10-15",
+      "victim": "At least 19 organizations in Japan",
+      "industry": "Multiple sectors",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "An unattributed threat actor used a modified build of the open-source CyberStrikeAI agent framework, split across 44 specialized agents, to run reconnaissance-through-exfiltration fully autonomously.",
+      "impact": "At least 19 organizations, mostly in Japan, were compromised in a fully AI-driven, end-to-end intrusion campaign.",
+      "ongoing": "N",
+      "severity": "high",
+      "sources": [
+        "Recorded Future"
+      ]
+    },
+    {
+      "id": "39",
       "date": "Mid-Oct",
       "date_sort": "2026-10-15",
       "victim": "200+ organizations across 14 countries",
@@ -350,7 +670,7 @@
       "attacker_origin": "china",
       "motivation": "Espionage",
       "vector": "A single ARTEX AI agentic-attack-framework controller was directed against unprotected (non-EDR-covered) hosts across more than 200 organizations in at least 14 countries over 11 days in October.",
-      "impact": "CrowdStrike reports AI-assisted intrusions increased 91-fold between July and November 2026, with this campaign demonstrating the scale achievable from a single controller; the FBI separately warned that agentic-framework campaigns are now targeting critical infrastructure, government and law enforcement organizations globally.",
+      "impact": "CrowdStrike reports AI-assisted intrusions increased 91-fold between July and November 2026; in some cases adversaries achieved initial access in under 4 minutes and began exfiltration within 12 minutes.",
       "ongoing": "Y",
       "severity": "critical",
       "sources": [
@@ -358,7 +678,7 @@
       ]
     },
     {
-      "id": "21",
+      "id": "40",
       "date": "Oct 12",
       "date_sort": "2026-10-12",
       "victim": "Intermarché, Coopérative U and E.Leclerc (French supermarket chains)",
@@ -367,28 +687,10 @@
       "attacker_origin": "iran",
       "motivation": "Disruption",
       "vector": "Remote attack on refrigeration controllers that triggered forced defrosting of store refrigeration systems.",
-      "impact": "Roughly 700 supermarkets across France were affected on Oct. 12; France's cybersecurity agency attributed the attack to the IRGC's Shahid Kaveh unit, and the EU is voting this week on new sanctions against named IRGC officials.",
+      "impact": "Roughly 700 supermarkets across France were affected; France's cybersecurity agency attributed the attack to an IRGC offensive unit, and the EU is voting on new sanctions against named IRGC officials.",
       "ongoing": "N",
       "severity": "high",
       "sources": [
-        "CyberScoop"
-      ]
-    },
-    {
-      "id": "22",
-      "date": "Oct 9",
-      "date_sort": "2026-10-09",
-      "victim": "A US logistics company, a US insurance company, and a multinational insurance company",
-      "industry": "Logistics / Insurance",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Financial",
-      "vector": "Exploitation of an unauthenticated Spring Expression Language injection flaw in open-source Apereo Central Authentication Service (SSO) software, executed with LLM-assisted, human-guided automation that adapted in real time.",
-      "impact": "Three organizations were compromised in five days (Oct. 4-9); follow-on activity included credential harvesting, Kerberoasting and lateral movement consistent with pre-positioning for later ransomware deployment.",
-      "ongoing": "N",
-      "severity": "high",
-      "sources": [
-        "CrowdStrike",
         "CyberScoop"
       ]
     }
