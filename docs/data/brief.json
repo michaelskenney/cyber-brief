@@ -1,65 +1,104 @@
 {
-  "generated_at": "2026-12-18T09:06:55.888012+00:00",
+  "generated_at": "2026-12-18T21:06:55.405130+00:00",
   "period_searched": "December 16-18, 2026",
-  "incident_count": 34,
+  "incident_count": 24,
   "incidents": [
     {
       "id": "1",
-      "date": "Dec 16-18",
+      "date": "Dec 9-18",
       "date_sort": "2026-12-18",
       "victim": "Organizations running Microsoft IIS/ASP.NET worldwide",
       "industry": "Multiple sectors",
       "attacker": "Unknown — criminal likely",
-      "attacker_origin": "unknown",
+      "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "Mass exploitation of CVE-2026-142748 (\"NemesIIS\"), an unauthenticated remote-code-execution flaw in classic ASP.NET on IIS patched December 8; a self-spreading worm (\"NemesIIS Autohunt,\" apparently Chinese-authored) and multiple ransomware gangs (Weaxor, Sorry) steal ASP.NET machine keys and encrypt systems, in one case within 57 seconds of compromise.",
-      "impact": "At least 3,700+ servers across roughly 3,300 organizations compromised as of mid-December, about two-thirds in the US; separate reporting found roughly 80 US federal, state and local government IIS servers breached, plus government networks in Luxembourg and France; patching alone does not remove stolen machine keys or existing persistence.",
+      "vector": "Mass exploitation of CVE-2026-142748 (\"NemesIIS\"), a 9.8-severity unauthenticated remote-code-execution flaw in classic ASP.NET on IIS patched December 8; a self-spreading worm (\"NemesIIS Autohunt,\" apparently written by a Chinese-speaking author) and ransomware gangs (Weaxor, Sorry) steal ASP.NET machine keys, with one intrusion reaching ransomware deployment in 57 seconds.",
+      "impact": "CISA and researchers confirm widespread ransomware activity across thousands of servers; reporting separately found roughly 81 US government IIS servers compromised via an AI-driven ARTEX-linked campaign. Patching alone does not remove stolen machine keys or existing persistence.",
       "ongoing": "Y",
       "severity": "critical",
       "sources": [
         "therecord.media",
-        "recordedfuture.com",
-        "risky.biz",
         "isc.sans.edu",
-        "blog.talosintelligence.com"
+        "blog.talosintelligence.com",
+        "risky.biz",
+        "crowdstrike.com"
       ]
     },
     {
       "id": "2",
-      "date": "Dec 4-18",
+      "date": "Dec 17-18",
       "date_sort": "2026-12-18",
-      "victim": "Woolworths Group",
-      "industry": "Retail / Grocery",
-      "attacker": "Unknown — criminal likely",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Two separate breaches discovered in early December (beginning Dec 4) prompted the company to proactively isolate systems across its supply chain and online operations.",
-      "impact": "Breach exposed personal data of 14 million customers; the online store will remain offline until 2027, and the company estimates up to AUS$180 million in lost revenue and recovery costs; supply-chain disruptions have caused shortages of fresh produce across Australia and New Zealand.",
+      "victim": "Orlen and Tauron (Polish energy companies)",
+      "industry": "Energy",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Disruption",
+      "vector": "Ransomware attack on Orlen's infrastructure, described by a Polish official only as coming \"from the East\"; Tauron separately warned hackers may have stolen customer data from two subsidiaries.",
+      "impact": "Disrupted card payments at Orlen gas stations across Poland, Lithuania, Slovakia and the Czech Republic, forced suspension of gas trading on the Polish Power Exchange, and caused refueling delays at Warsaw Chopin Airport; refineries and power plants kept operating normally and some disruptions persist.",
       "ongoing": "Y",
       "severity": "critical",
       "sources": [
+        "therecord.media",
         "risky.biz"
       ]
     },
     {
       "id": "3",
-      "date": "Dec 18",
+      "date": "Dec 17-18",
       "date_sort": "2026-12-18",
-      "victim": "Dutch STD-testing scheduling platform (municipal health services)",
-      "industry": "Healthcare / Public Health",
+      "victim": "Organizations using Cisco Secure Firewall ASA/FTD and Barracuda Email Security Gateway",
+      "industry": "Multiple sectors",
       "attacker": "Unknown",
       "attacker_origin": "unknown",
       "motivation": "Unclear",
-      "vector": "Security breach detected on the platform used to schedule sexually-transmitted-disease testing appointments.",
-      "impact": "Platform taken offline; 17 municipal health services (GGDs) stopped all STD testing as a result.",
+      "vector": "Unauthenticated, pre-auth root-level remote code execution via CVE-2026-131524 (Cisco ASA/FTD VPN web server, CVSS 10) and CVE-2026-151754 (Barracuda ESG mail-log command injection, CVSS 9.2); both added to CISA's Known Exploited Vulnerabilities catalog.",
+      "impact": "Edge devices at an unspecified number of organizations are under active attack, with successful exploitation giving attackers complete, root-level compromise of affected devices.",
       "ongoing": "Y",
-      "severity": "medium",
+      "severity": "critical",
       "sources": [
-        "risky.biz"
+        "darkreading.com",
+        "cisa.gov",
+        "cyber.gov.au",
+        "dfs.ny.gov"
       ]
     },
     {
       "id": "4",
+      "date": "Dec 18",
+      "date_sort": "2026-12-18",
+      "victim": "22+ British retail and consumer brands (via shared suppliers Yotpo and Apexx)",
+      "industry": "Retail / Travel",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "Breaches at shared technology suppliers — marketing platform Yotpo and payment platform Apexx — exposed customer data at downstream brands; UK's ICO says the incidents do not appear to be a single coordinated campaign.",
+      "impact": "At least 22 brands (including TM Lewin, Liverpool FC, Wimbledon's shop and Ann Summers via Yotpo, and roughly 575,000 Ryanair, Jet2 and Virgin Atlantic passengers via Apexx) have notified customers of exposed names, emails, phone numbers and other personal data in the past 10 days; ICO is assessing further reports from Sainsbury's, CDS Superstores and New Look.",
+      "ongoing": "Y",
+      "severity": "medium",
+      "sources": [
+        "therecord.media"
+      ]
+    },
+    {
+      "id": "5",
+      "date": "Dec 17",
+      "date_sort": "2026-12-17",
+      "victim": "US Department of Justice",
+      "industry": "Government",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "Hackers used AI tools to exploit the NemesIIS (CVE-2026-142748) vulnerability against a legacy Microsoft-based crisis-communications system used to send emergency alerts to DOJ personnel.",
+      "impact": "Attackers took over the platform and stole data belonging to some employees; DOJ has decommissioned the affected system.",
+      "ongoing": "N",
+      "severity": "high",
+      "sources": [
+        "reuters.com",
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "6",
       "date": "Dec 17",
       "date_sort": "2026-12-17",
       "victim": "US State Department",
@@ -67,17 +106,16 @@
       "attacker": "Unknown",
       "attacker_origin": "unknown",
       "motivation": "Unclear",
-      "vector": "Suspected cyberattack; specific vector not disclosed. This is the department's second incident this month after a payment tool used by US embassies was also hacked.",
-      "impact": "The department took some IT systems offline and notified employees via an internal memo; investigation ongoing.",
+      "vector": "Suspected cyberattack; specific vector not disclosed. This is the department's second incident this month after a payment tool used by US embassies was also compromised.",
+      "impact": "The department took some IT systems offline and notified employees via internal memo; investigation ongoing.",
       "ongoing": "Y",
       "severity": "high",
       "sources": [
-        "reuters.com",
         "risky.biz"
       ]
     },
     {
-      "id": "5",
+      "id": "7",
       "date": "Dec 17",
       "date_sort": "2026-12-17",
       "victim": "DevOps employees at blockchain and cryptocurrency companies",
@@ -85,8 +123,8 @@
       "attacker": "North Korea — state-sponsored, financially motivated",
       "attacker_origin": "north_korea",
       "motivation": "Financial",
-      "vector": "Operated a fictitious blockchain-infrastructure company, \"CITA Lab,\" posting fake job listings and conducting recruiter outreach on LinkedIn and other platforms; targets were tasked with a fraudulent \"code review test\" requiring them to clone a malicious Git repository.",
-      "impact": "Victims who cloned the staged repository had credentials stolen, privileges escalated and company cryptocurrency holdings exfiltrated; the FBI took the campaign's infrastructure offline in October and disclosed the operation publicly this week.",
+      "vector": "Operated a fictitious blockchain-infrastructure company, \"CITA Lab,\" posting fake job listings and recruiter outreach on LinkedIn and other platforms; targets were tasked with a fraudulent \"code review test\" requiring them to clone a malicious Git repository.",
+      "impact": "Victims who cloned the staged repository had credentials stolen, privileges escalated and company cryptocurrency holdings exfiltrated; FBI took the campaign's infrastructure offline in October and disclosed the operation publicly this week.",
       "ongoing": "N",
       "severity": "high",
       "sources": [
@@ -94,16 +132,16 @@
       ]
     },
     {
-      "id": "6",
+      "id": "8",
       "date": "Dec 17",
       "date_sort": "2026-12-17",
       "victim": "Finnish government, defense industry and media figures",
-      "industry": "Government",
+      "industry": "Government / Defense",
       "attacker": "Russia — state-linked espionage group",
       "attacker_origin": "russia",
       "motivation": "Espionage",
-      "vector": "Phishing campaigns impersonating Signal support or trusted contacts to trick targets into sharing account recovery keys or scanning malicious \"linked device\" QR codes.",
-      "impact": "Finland's SUPO warned that Russian intelligence services have repeatedly attempted to hijack Signal accounts of government officials, defense-company leaders and influencers to read messages, harvest contacts and launch further phishing.",
+      "vector": "Phishing campaigns targeting employees of the Finnish government, societal influencers and defense-company management in an attempt to hijack their Signal messaging accounts.",
+      "impact": "Finland's security and intelligence service (SUPO) warned that successful account hijacking could expose message contents, contact networks and organizational details, and enable further credible phishing against associates.",
       "ongoing": "Y",
       "severity": "medium",
       "sources": [
@@ -111,137 +149,103 @@
       ]
     },
     {
-      "id": "7",
-      "date": "Dec 17",
-      "date_sort": "2026-12-17",
-      "victim": "PKN Orlen",
-      "industry": "Energy",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Disruption",
-      "vector": "Cyberattack against the Polish energy company's IT systems; the company described the attack as originating \"from the East,\" without further attribution.",
-      "impact": "Some IT systems were shut down; card payments are currently down at the company's gas stations.",
-      "ongoing": "Y",
-      "severity": "high",
-      "sources": [
-        "risky.biz"
-      ]
-    },
-    {
-      "id": "8",
-      "date": "Dec 17",
-      "date_sort": "2026-12-17",
-      "victim": "Government of Alberta, Canada",
-      "industry": "Government",
-      "attacker": "Criminal gang — data extortion",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Not disclosed; confirmed after the Azur data-extortion group listed the Canadian province on its dark-web leak site.",
-      "impact": "Alberta's government confirmed a cyberattack; the scope of any data theft has not yet been detailed.",
-      "ongoing": "Y",
-      "severity": "high",
-      "sources": [
-        "risky.biz"
-      ]
-    },
-    {
       "id": "9",
       "date": "Dec 17",
       "date_sort": "2026-12-17",
-      "victim": "Crédit Agricole customers (via budget-app vendor Linxo)",
-      "industry": "Financial Services",
-      "attacker": "Unknown — criminal likely",
+      "victim": "Multiple global organizations including AMD, Cigna Healthcare, Paychex and Henry Schein",
+      "industry": "Multiple sectors",
+      "attacker": "Criminal gang — data extortion",
       "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "Data stolen from Linxo, the French bank's budget-management and payments app.",
-      "impact": "Personal and financial information of more than 400,000 customers stolen, including bank account numbers, balances and some transaction histories.",
-      "ongoing": "N",
+      "vector": "A Com-linked extortion cluster (tracked by Unit 42 as \"Inception\") that typically relies on vishing/phishing kits for initial access was observed for the first time using the ARTEX agentic offensive framework, possibly via an access-broker partnership, to collect additional victim data.",
+      "impact": "Group has posted victim data from multiple large organizations to its leak site as part of extortion-only operations; targeting spans healthcare, manufacturing, high technology and retail.",
+      "ongoing": "Y",
       "severity": "high",
       "sources": [
-        "risky.biz"
+        "cyberscoop.com",
+        "unit42.paloaltonetworks.com"
       ]
     },
     {
       "id": "10",
-      "date": "Dec 17",
+      "date": "Dec 3-17",
       "date_sort": "2026-12-17",
-      "victim": "Two Politico Europe journalists",
-      "industry": "Media",
+      "victim": "Principal Financial Group and its 401(k) recordkeeping clients (incl. Fidelity National Financial, United Fire Group)",
+      "industry": "Financial Services",
       "attacker": "Unknown",
       "attacker_origin": "unknown",
-      "motivation": "Espionage",
-      "vector": "Spyware infection of journalists' phones, detected by Belgian intelligence services.",
-      "impact": "Attack sought to intercept the journalists' communications with EU officials; Politico identified the two affected reporters, who cover its Europe publication.",
+      "motivation": "Unclear",
+      "vector": "Principal detected suspicious activity within its systems and took them offline as a precaution beginning Dec. 3; nature of the activity not disclosed.",
+      "impact": "Plan participants at multiple client companies nationwide were unable to direct account assets, take loans or request distributions during the blackout; access was restored Dec. 15.",
       "ongoing": "N",
       "severity": "high",
       "sources": [
-        "risky.biz"
+        "sec.gov"
       ]
     },
     {
       "id": "11",
-      "date": "Dec 17",
+      "date": "Oct 2026",
       "date_sort": "2026-12-17",
-      "victim": "NHS Dumfries and Galloway (Scotland)",
-      "industry": "Healthcare",
-      "attacker": "Criminal gang — ransomware",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "The INC Ransom group accessed the network via VPN using valid credentials for an account that should not have had remote access; the health board had weak password policies and no multifactor authentication on remote or admin access.",
-      "impact": "UK's Information Commissioner fined the board £102,900 after finding hackers stole sensitive records — including children's mental health records, genetic test results and sexual-health information — on at least 474,741 people, publishing 7.1 million of more than 8.7 million stolen files after the board refused to pay a ransom. The underlying breach occurred in February-March 2024.",
+      "victim": "WeChat users (via a zero-click exploit)",
+      "industry": "Technology / Messaging",
+      "attacker": "Unknown — commercial spyware vendor",
+      "attacker_origin": "unknown",
+      "motivation": "Espionage",
+      "vector": "Mercenary spyware firm Candiru developed an apparently AI-assisted (\"vibe-coded\") zero-click remote-code-execution exploit requiring only that a target open WeChat; the firm's exploit-development panel was left exposed online.",
+      "impact": "Citizen Lab discovered the exposed infrastructure, notified WeChat in October, and the flaw was mitigated before public disclosure this week; research highlights AI's growing role in lowering barriers for spyware development.",
       "ongoing": "N",
-      "severity": "high",
+      "severity": "medium",
       "sources": [
-        "therecord.media"
+        "cyberscoop.com"
       ]
     },
     {
       "id": "12",
-      "date": "Nov 18 (confirmed Dec 17)",
+      "date": "Dec 17",
       "date_sort": "2026-12-17",
-      "victim": "Allstate Corporation",
-      "industry": "Insurance",
-      "attacker": "Unknown — criminal likely",
-      "attacker_origin": "unknown",
-      "motivation": "Unclear",
-      "vector": "AI-driven cyberattack beginning November 18; specific vector not disclosed in the company's SEC filing.",
-      "impact": "After weeks of denials, Allstate confirmed in an SEC filing that a recent IT outage was caused by a security breach, which disrupted customer service, agent support and new-business sales functions.",
-      "ongoing": "Y",
+      "victim": "Oil and gas critical infrastructure in the US, Ukraine and Europe",
+      "industry": "Energy / Oil & Gas",
+      "attacker": "Russia — state-sponsored hacking group",
+      "attacker_origin": "russia",
+      "motivation": "Disruption",
+      "vector": "Russian national Artem Revenskii conspired with Russian government-sponsored hacking group \"Sector16\" to hack, damage and interfere with industrial control systems at oil and gas facilities between February and October 2025.",
+      "impact": "Revenskii was sentenced Dec. 17 to 100 months in federal prison for conspiracy to commit wire fraud, damaging a protected computer, and aggravated identity theft, alongside a related fraud and ID-theft scheme.",
+      "ongoing": "N",
       "severity": "high",
       "sources": [
-        "risky.biz"
+        "justice.gov"
       ]
     },
     {
       "id": "13",
       "date": "Dec 16",
       "date_sort": "2026-12-16",
-      "victim": "US Department of Justice",
-      "industry": "Government",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Unclear",
-      "vector": "AI-assisted exploitation of the NemesIIS (CVE-2026-142748) IIS/ASP.NET vulnerability against a legacy Microsoft crisis-communications system used to send emergency alerts to DOJ personnel.",
-      "impact": "Attackers took over the legacy alert platform and stole data belonging to some DOJ employees; the department has decommissioned the system.",
+      "victim": "Unnamed Israeli construction and device-manufacturing firm",
+      "industry": "Manufacturing",
+      "attacker": "Iran — state-directed hacktivist proxies",
+      "attacker_origin": "iran",
+      "motivation": "Disruption",
+      "vector": "An Iran-aligned group ESET tracks as \"Rusty Boots\" deployed RandReaper, a Rust-based UEFI wiper, on multiple machines; initial access vector unknown, and the wiper's unsigned installer malfunctioned, requiring attackers to manually deploy components.",
+      "impact": "Attack (which occurred in March 2026 and was disclosed this week) was intended to render systems inoperable; the victim, though not a major defense contractor, reportedly provides indirect support to Israeli military operations.",
       "ongoing": "N",
-      "severity": "critical",
+      "severity": "high",
       "sources": [
-        "reuters.com",
-        "bloomberg.com",
-        "risky.biz"
+        "cyberscoop.com",
+        "darkreading.com"
       ]
     },
     {
       "id": "14",
       "date": "Dec 16",
       "date_sort": "2026-12-16",
-      "victim": "Luxembourg government — social security agency",
+      "victim": "Government of Alberta, Canada",
       "industry": "Government",
-      "attacker": "Unknown — criminal likely",
-      "attacker_origin": "unknown",
-      "motivation": "Unclear",
-      "vector": "Exploited the NemesIIS (CVE-2026-142748) vulnerability against an internet-connected server, then pivoted to internal systems.",
-      "impact": "Officials say the intrusion was detected immediately; investigation ongoing.",
+      "attacker": "Criminal gang — data extortion",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "Not disclosed; confirmed after the Azur data-extortion group listed the province on its dark-web leak site.",
+      "impact": "Alberta government confirmed a cyberattack; scope of data exposed not yet detailed.",
       "ongoing": "Y",
       "severity": "high",
       "sources": [
@@ -252,17 +256,16 @@
       "id": "15",
       "date": "Dec 16",
       "date_sort": "2026-12-16",
-      "victim": "Trend Micro",
-      "industry": "Cybersecurity",
-      "attacker": "Unknown — criminal likely",
+      "victim": "GitHub (Microsoft)",
+      "industry": "Technology",
+      "attacker": "Unknown",
       "attacker_origin": "unknown",
       "motivation": "Unclear",
-      "vector": "Exploited the NemesIIS (CVE-2026-142748) IIS/ASP.NET vulnerability against one of the company's more than 50,000 IT assets to reach its partner portal.",
-      "impact": "Stolen data from one compromised server included partner names, emails, usernames and portal passwords; the company says products and contracts were unaffected and no fraudulent logins have been detected.",
-      "ongoing": "N",
+      "vector": "Not disclosed.",
+      "impact": "Attackers breached roughly 4,300 internal GitHub repositories; full scope of exposed data not yet detailed.",
+      "ongoing": "Y",
       "severity": "high",
       "sources": [
-        "therecord.media",
         "risky.biz"
       ]
     },
@@ -270,218 +273,99 @@
       "id": "16",
       "date": "Dec 16",
       "date_sort": "2026-12-16",
-      "victim": "A Com-linked data extortion group's victims, including AMD, Cigna Healthcare, Paychex and Henry Schein",
-      "industry": "Multiple (Technology, Healthcare, Manufacturing, Retail)",
-      "attacker": "Criminal gang — data extortion",
+      "victim": "Trend Micro",
+      "industry": "Technology / Cybersecurity",
+      "attacker": "Unknown — criminal likely",
       "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Group historically relies on vishing/phishing kits that mimic corporate login portals; researchers assess with moderate-to-high confidence it has begun using the ARTEX agentic offensive AI framework for data collection, either directly or via an access-broker partnership.",
-      "impact": "New tranches of stolen data likely obtained using AI-driven tooling; named victims since November include AMD, Cigna Healthcare, Paychex and Henry Schein, with targeting across healthcare, manufacturing, technology and retail.",
-      "ongoing": "Y",
+      "motivation": "Unclear",
+      "vector": "Hackers exploited the NemesIIS vulnerability (CVE-2026-142748) to compromise a server on Trend Micro's partner portal.",
+      "impact": "Names, email addresses, usernames and portal passwords stolen from one compromised server despite the company identifying 50,000+ potentially vulnerable assets and acting quickly; no unauthorized logins detected using the stolen credentials.",
+      "ongoing": "N",
       "severity": "high",
       "sources": [
-        "cyberscoop.com"
+        "therecord.media"
       ]
     },
     {
       "id": "17",
       "date": "Dec 16",
       "date_sort": "2026-12-16",
-      "victim": "Unnamed Israeli construction and device-manufacturing firm",
-      "industry": "Construction / Manufacturing",
-      "attacker": "Iran — state-directed hacktivist proxies",
-      "attacker_origin": "iran",
-      "motivation": "Disruption",
-      "vector": "Rust-based UEFI wiper (\"RandReaper\") deployed across multiple machines; initial access and the method used to bypass UEFI Secure Boot remain unknown.",
-      "impact": "Wiper overwrote disk drives with random data to render systems inoperable and displayed a taunting Hebrew-language message; the attack occurred in March and was disclosed this week.",
+      "victim": "Luxembourg government — social security agency",
+      "industry": "Government",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "criminal",
+      "motivation": "Unclear",
+      "vector": "Hackers exploited an internet-connected server via the NemesIIS vulnerability and pivoted to other internal systems.",
+      "impact": "Intrusion into Luxembourg's social security agency; officials say it was detected immediately and contained.",
       "ongoing": "N",
       "severity": "high",
       "sources": [
-        "darkreading.com",
-        "cyberscoop.com"
+        "risky.biz"
       ]
     },
     {
       "id": "18",
       "date": "Dec 16",
       "date_sort": "2026-12-16",
-      "victim": "Israeli citizens and organizations",
-      "industry": "Multiple sectors",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Unclear",
-      "vector": "Phishing campaign (\"Operation Fake Badge\") uses phony Israeli police notices hosted on disposable GitHub accounts to deliver a preconfigured version of the legitimate SimpleHelp remote-support tool.",
-      "impact": "Victims who run the disguised download give attackers full remote control of their system, including screen viewing, keyboard/mouse control, file transfer and command execution; infrastructure overlaps with earlier AsyncRAT activity and spans a rotating cluster of command-and-control domains.",
+      "victim": "Allstate Corporation",
+      "industry": "Insurance",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "criminal",
+      "motivation": "Disruption",
+      "vector": "Near-continuous AI-driven cyberattacks beginning Nov. 18; specific vector not disclosed.",
+      "impact": "Confirmed via SEC filing this week after weeks of denial that an IT outage was caused by a security breach; disrupted customer service, agent support and new-business sales functions.",
       "ongoing": "Y",
-      "severity": "medium",
+      "severity": "high",
       "sources": [
-        "darkreading.com"
+        "darkreading.com",
+        "risky.biz"
       ]
     },
     {
       "id": "19",
-      "date": "Dec 16",
-      "date_sort": "2026-12-16",
-      "victim": "Liberty Mutual (via a third-party claims-photo vendor)",
-      "industry": "Insurance",
-      "attacker": "Unknown — criminal likely",
-      "attacker_origin": "unknown",
+      "date": "Dec 11",
+      "date_sort": "2026-12-11",
+      "victim": "Abbott Laboratories (Cancer Diagnostics division)",
+      "industry": "Healthcare",
+      "attacker": "Criminal gang — data extortion",
+      "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "Attackers allegedly exploited a third-party vendor's systems used to process claims-related photo uploads submitted through Liberty Mutual's homeowner-claims mobile app.",
-      "impact": "Sensitive customer information submitted through the claims app was accessed; full scope not disclosed.",
-      "ongoing": "N",
-      "severity": "medium",
+      "vector": "ShinyHunters voice-phished (\"vished\") employees of Abbott's cancer-diagnosis business in June/July to gain access to internal systems.",
+      "impact": "State-AG breach disclosures filed Dec. 11 indicate roughly 14.5 million patients' personal and health information was compromised; stolen data was leaked online in August.",
+      "ongoing": "Y",
+      "severity": "critical",
       "sources": [
         "darkreading.com"
       ]
     },
     {
       "id": "20",
-      "date": "Dec 16",
-      "date_sort": "2026-12-16",
-      "victim": "GitHub (Microsoft)",
-      "industry": "Technology",
+      "date": "Dec 9",
+      "date_sort": "2026-12-09",
+      "victim": "Athene Holding Ltd.",
+      "industry": "Insurance",
       "attacker": "Unknown",
       "attacker_origin": "unknown",
       "motivation": "Unclear",
-      "vector": "Not disclosed.",
-      "impact": "Attackers reportedly breached 4,300 internal GitHub repositories; scope of data exposed not detailed.",
+      "vector": "Unauthorized activity detected on IT systems; attack method not disclosed. Company's SEC filing described it as consistent with a broader pattern of attacks against banking, insurance and associated service providers.",
+      "impact": "Personal information belonging to a substantial, unspecified number of individuals may have been accessed.",
       "ongoing": "Y",
       "severity": "high",
       "sources": [
-        "risky.biz"
+        "darkreading.com"
       ]
     },
     {
       "id": "21",
-      "date": "Dec 16",
-      "date_sort": "2026-12-16",
-      "victim": "VodafoneZiggo customers (via a voucher-issuing vendor)",
-      "industry": "Telecommunications",
-      "attacker": "Unknown — criminal likely",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Breach of a third-party company that issues vouchers on behalf of the Dutch ISP.",
-      "impact": "Data of 148,000 customers stolen.",
-      "ongoing": "N",
-      "severity": "medium",
-      "sources": [
-        "risky.biz"
-      ]
-    },
-    {
-      "id": "22",
-      "date": "Dec 16",
-      "date_sort": "2026-12-16",
-      "victim": "CDS Superstores (The Range, Homebase, Wilko)",
-      "industry": "Retail",
-      "attacker": "Unknown — criminal likely",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Not disclosed.",
-      "impact": "Hackers breached systems and stole user data, including payment card details.",
-      "ongoing": "N",
-      "severity": "medium",
-      "sources": [
-        "risky.biz"
-      ]
-    },
-    {
-      "id": "23",
-      "date": "Dec 2026",
-      "date_sort": "2026-12-16",
-      "victim": "Redis (open-source project maintainers)",
-      "industry": "Technology / Open Source",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Unclear",
-      "vector": "Attacker breached two GitHub accounts belonging to Redis developers.",
-      "impact": "Some internal credentials were stolen, but the attacker did not get far enough to modify official releases; Redis rotated all exposed credentials.",
-      "ongoing": "N",
-      "severity": "medium",
-      "sources": [
-        "risky.biz"
-      ]
-    },
-    {
-      "id": "24",
-      "date": "Dec 14",
-      "date_sort": "2026-12-14",
-      "victim": "City of Omaha and Douglas County, Nebraska",
-      "industry": "Government",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Unclear",
-      "vector": "Not disclosed.",
-      "impact": "Cyberattack took down city and county IT systems and the telephone network; offices closed to recover, board meetings were canceled, jurors were told to stay home and some police work had to be done with pen and paper.",
-      "ongoing": "Y",
-      "severity": "high",
-      "sources": [
-        "risky.biz"
-      ]
-    },
-    {
-      "id": "25",
-      "date": "Dec 11",
-      "date_sort": "2026-12-11",
-      "victim": "Abbott Laboratories (Cancer Diagnostics division, formerly Exact Sciences)",
-      "industry": "Healthcare",
-      "attacker": "Criminal gang — data extortion",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "The ShinyHunters extortion group voice-phished (\"vished\") employees of Abbott's cancer-diagnosis business to gain entry into internal systems.",
-      "impact": "Breach discovered in July 2026 affected nearly 14.5 million patients per state attorney-general filings — well above Abbott's earlier public figures — exposing Social Security numbers, financial information, health/diagnosis data and government ID numbers.",
-      "ongoing": "N",
-      "severity": "critical",
-      "sources": [
-        "darkreading.com"
-      ]
-    },
-    {
-      "id": "26",
-      "date": "Dec 10",
-      "date_sort": "2026-12-10",
-      "victim": "Government, telecom, defense, semiconductor and pharmaceutical organizations across ~60 countries",
-      "industry": "Multiple (Government, Telecom, Defense, Semiconductor, Pharma)",
-      "attacker": "China — state-suspected espionage group",
-      "attacker_origin": "china",
-      "motivation": "Espionage",
-      "vector": "Uses the open-source ARTEX agentic AI framework for automated reconnaissance, exploitation and lateral movement, deliberately targeting hosts lacking endpoint detection coverage, followed by deployment of a custom backdoor.",
-      "impact": "As of December 10, roughly 290 organizations in nearly 60 countries and territories targeted; post-exploitation activity, including deployment of the BLOODALCHEMY backdoor, confirmed at nine or more organizations.",
-      "ongoing": "Y",
-      "severity": "critical",
-      "sources": [
-        "crowdstrike.com"
-      ]
-    },
-    {
-      "id": "27",
-      "date": "Dec 9",
-      "date_sort": "2026-12-09",
-      "victim": "Athene Holding Ltd.",
-      "industry": "Insurance / Retirement Services",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Unclear",
-      "vector": "Unauthorized activity detected on IT systems; company cites a broader pattern of attacks against banking, insurance and associated service providers; specific vector not disclosed.",
-      "impact": "Personal information belonging to a substantial number of individuals may have been accessed.",
-      "ongoing": "Y",
-      "severity": "high",
-      "sources": [
-        "darkreading.com"
-      ]
-    },
-    {
-      "id": "28",
-      "date": "Dec 8",
+      "date": "Dec 6-8",
       "date_sort": "2026-12-08",
       "victim": "LG Energy Solution, LG CNS and LG Electronics",
       "industry": "Manufacturing / Electronics",
       "attacker": "Unknown",
       "attacker_origin": "unknown",
       "motivation": "Unclear",
-      "vector": "Three separate intrusions between December 6-8; attackers also compromised virtual desktop infrastructure managed through LG CNS. Initial access vector not disclosed.",
-      "impact": "LG Energy Solution halted operations at all 15 of its battery manufacturing plants for three days as a precaution; South Korea's government ordered a joint public-private investigation.",
+      "vector": "Three separate cyberattacks against LG Group affiliates; attack vector not disclosed.",
+      "impact": "LG Energy Solution shut down 15 regional battery manufacturing plants for three days to verify system integrity; South Korea's government opened a joint public-private investigation, calling the incidents a serious national threat.",
       "ongoing": "Y",
       "severity": "critical",
       "sources": [
@@ -489,41 +373,24 @@
       ]
     },
     {
-      "id": "29",
-      "date": "Dec 5",
+      "id": "22",
+      "date": "Oct-Nov 2026",
       "date_sort": "2026-12-05",
-      "victim": "Booking.com customers (via identity-verification vendor AU10TIX)",
-      "industry": "Travel / Hospitality",
+      "victim": "US government and private-sector organizations",
+      "industry": "Multiple sectors",
       "attacker": "Unknown — criminal likely",
       "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Data reportedly taken from identity-verification provider AU10TIX, which disclosed its own security breach on December 5.",
-      "impact": "Hackers stole users' personal details, including identity-verification documents and photographs.",
-      "ongoing": "N",
-      "severity": "medium",
-      "sources": [
-        "risky.biz"
-      ]
-    },
-    {
-      "id": "30",
-      "date": "Early Dec 2026",
-      "date_sort": "2026-12-01",
-      "victim": "Financial institutions, primarily in Southeast Asia",
-      "industry": "Financial Services",
-      "attacker": "Unknown — criminal likely",
-      "attacker_origin": "unknown",
-      "motivation": "Financial",
-      "vector": "Microsoft observed a Cambodia-based group using the ARTEX agentic offensive framework alongside conventional tools.",
-      "impact": "Campaign targeted financial institutions primarily in Southeast Asia; further scope not disclosed.",
+      "motivation": "Unclear",
+      "vector": "FBI warning on \"Super Intelligence\" (SI)-enabled, largely automated attacks using the ARTEX framework and similar agentic tools to streamline reconnaissance through data exfiltration against internet-exposed applications, self-service portals, cloud infrastructure and partner/supplier systems.",
+      "impact": "Campaigns active since at least October 2026 across multiple critical infrastructure sectors including government and law enforcement; underlies several of the specific intrusions reported this week (DOJ, State Department, NemesIIS exploitation).",
       "ongoing": "Y",
       "severity": "medium",
       "sources": [
-        "cyberscoop.com"
+        "ic3.gov"
       ]
     },
     {
-      "id": "31",
+      "id": "23",
       "date": "Nov 18",
       "date_sort": "2026-11-18",
       "victim": "MetLife, Inc. (US Group Benefits portal)",
@@ -531,8 +398,8 @@
       "attacker": "Unknown",
       "attacker_origin": "unknown",
       "motivation": "Unclear",
-      "vector": "Security incident affecting the US Group Benefits Portal; vector not disclosed.",
-      "impact": "Certain data was exposed; the company temporarily took some systems offline with no impact on its ability to meet customer obligations.",
+      "vector": "Security incident exposed certain data in MetLife's US Group Benefits Portal; specific vector not disclosed.",
+      "impact": "Company temporarily took some systems offline; no impact to ability to meet customer obligations, per its SEC 8-K filing.",
       "ongoing": "N",
       "severity": "medium",
       "sources": [
@@ -540,55 +407,20 @@
       ]
     },
     {
-      "id": "32",
-      "date": "Nov 2026",
-      "date_sort": "2026-11-15",
-      "victim": "Mercor",
-      "industry": "Technology / AI",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Unclear",
-      "vector": "Not disclosed.",
-      "impact": "AI data-labeling company valued at $20 billion suffered a breach last month; Google has reportedly paused work with the company as a result.",
-      "ongoing": "N",
-      "severity": "high",
-      "sources": [
-        "risky.biz"
-      ]
-    },
-    {
-      "id": "33",
-      "date": "Oct 2026",
-      "date_sort": "2026-10-20",
-      "victim": "WeChat users in China, Finland, Israel and Yemen",
-      "industry": "Consumer / Mobile Messaging",
-      "attacker": "Unknown — commercial spyware vendor",
-      "attacker_origin": "unknown",
-      "motivation": "Espionage",
-      "vector": "Mercenary spyware firm Candiru developed an AI-assisted (\"vibecoded\") zero-click remote-code-execution exploit chain for WeChat, chaining several simple bugs; exploit infrastructure and logs were left exposed online.",
-      "impact": "Exploit was moved into limited production and used against WeChat numbers in at least four countries before researchers notified Tencent, which mitigated the flaw in October; customer identities remain unknown.",
-      "ongoing": "N",
-      "severity": "medium",
-      "sources": [
-        "cyberscoop.com",
-        "risky.biz"
-      ]
-    },
-    {
-      "id": "34",
-      "date": "Oct 2026",
-      "date_sort": "2026-10-15",
-      "victim": "South Korean financial organizations",
-      "industry": "Financial Services",
-      "attacker": "Unknown — criminal likely",
-      "attacker_origin": "unknown",
+      "id": "24",
+      "date": "Nov 11",
+      "date_sort": "2026-11-11",
+      "victim": "Maersk (via inherited LF Logistics systems)",
+      "industry": "Logistics / Shipping",
+      "attacker": "Criminal gang — data extortion",
+      "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "An unidentified threat actor used the ARTEX agentic offensive AI framework to probe multiple targets and attack paths; exposed files on the attacker's own infrastructure let researchers reconstruct the operation.",
-      "impact": "Resulted in data theft at South Korean banking institutions during October 2026.",
+      "vector": "Unauthorized party accessed a local legacy system inherited through Maersk's 2022 acquisition of LF Logistics and extracted data; entry point not disclosed.",
+      "impact": "Extortion group WhiteArmor posted claimed stolen data to its leak site days before Maersk's disclosure; Maersk says its investigation \"strongly suggests no sensitive data has been disclosed,\" though the attacker's claims remain unverified.",
       "ongoing": "N",
       "severity": "high",
       "sources": [
-        "crowdstrike.com"
+        "cyberscoop.com"
       ]
     }
   ]
