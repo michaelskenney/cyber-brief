@@ -1,41 +1,39 @@
 {
-  "generated_at": "2026-12-22T09:07:06.167270+00:00",
+  "generated_at": "2026-12-22T21:05:27.163505+00:00",
   "period_searched": "December 8-22, 2026",
-  "incident_count": 15,
+  "incident_count": 13,
   "incidents": [
     {
       "id": "1",
-      "date": "Dec 21",
-      "date_sort": "2026-12-21",
-      "victim": "1Password",
-      "industry": "Technology / Password Management",
+      "date": "Dec 22 (2023 breach)",
+      "date_sort": "2026-12-22",
+      "victim": "HM Revenue & Customs (HMRC)",
+      "industry": "Government — Tax/Revenue",
       "attacker": "Unknown",
       "attacker_origin": "unknown",
-      "motivation": "IP theft",
-      "vector": "An attacker posed as a recruiter and lured a 1Password developer into a fake 'live coding challenge,' planting malware on the developer's personal computer that was then used to pivot over SSH to a company laptop and steal a GitHub OAuth token.",
-      "impact": "The attacker used the stolen token to pull 1Password's source code from internal GitHub repos, pushed malicious code that auto-deployed to a production backend service, and exfiltrated customer names, emails, internal identifiers, account metadata and verification tokens (no vault data or passwords were taken). The technique mirrors fake-interview attacks used in other 2026 breaches, including the North Korea-linked Binance theft.",
+      "motivation": "Unclear",
+      "vector": "Attackers exploited an unpatched, six-year-old Oracle WebLogic Server vulnerability (CVE-2017-10271) that HMRC had judged an \"acceptable\" risk and failed to patch within its own 30-day policy.",
+      "impact": "Names, addresses, and call-metadata for 8.5 million people were stolen in 2023. HMRC never notified affected individuals; the UK Information Commission reprimanded the agency last week for the decision, and lawmakers from three parties are now accusing successive governments of a cover-up.",
       "ongoing": "N",
-      "severity": "high",
+      "severity": "critical",
       "sources": [
-        "darkreading.com"
+        "therecord.media"
       ]
     },
     {
       "id": "2",
-      "date": "Dec 21",
-      "date_sort": "2026-12-21",
-      "victim": "Two French nationals / BreachForums and 60+ hacked companies (incl. Google, Cisco, Adidas, Qantas, Allianz Life, Workday, Chanel, TransUnion)",
-      "industry": "Multiple sectors",
+      "date": "Dec 22",
+      "date_sort": "2026-12-22",
+      "victim": "U.S. Postal Service (USPS)",
+      "industry": "Government — Postal Service",
       "attacker": "Criminal gang — data extortion",
       "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "ShinyHunters members hacked companies via credential theft and IT-support voice-phishing (including Salesforce and Salesloft Drift integrations), then extorted victims and sold stolen data through the BreachForums marketplace the group operated.",
-      "impact": "DOJ unsealed an indictment against two alleged French founders of ShinyHunters/BreachForums for hacking over 60 companies (2020-2021) and extorting at least 30 victims for more than $30 million (2023-2025). Separately, Dutch prosecutors charged the group's more recent alleged leader with plotting to murder one of the French suspects and a Google security researcher who tracked the group.",
-      "ongoing": "Y",
+      "vector": "Unspecified intrusion into USPS systems; the extortion group calling itself \"The Cabal\" claims to have stolen internal customer, employee and financial databases.",
+      "impact": "USPS says it contained the intrusion with no disruption to holiday operations and no evidence of a widespread enterprise attack. The Cabal posted samples of alleged commercial mailer records, verified addresses, staff directories and postage payment data, and is demanding payment for the full archive. USPS is the latest of several federal agencies (State, Treasury, Defense, Agriculture, FBI, CIA, U.S. Courts) to disclose a recent breach.",
+      "ongoing": "N",
       "severity": "high",
       "sources": [
-        "justice.gov",
-        "krebsonsecurity.com",
         "cyberscoop.com",
         "therecord.media"
       ]
@@ -44,13 +42,48 @@
       "id": "3",
       "date": "Dec 21",
       "date_sort": "2026-12-21",
+      "victim": "130+ U.S. and European aerospace and defense suppliers (some confirmed compromised)",
+      "industry": "Aerospace & Defense",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Espionage",
+      "vector": "AI agents built on the Hermes and ARTEX agentic offensive frameworks, driven by models from China's DeepSeek and xAI's Grok, autonomously identified targets, probed for vulnerabilities and assessed attack success with little human intervention; in at least one case a human operator overrode the AI's refusal to attack a target.",
+      "impact": "Researchers found attacker infrastructure holding a target list of 130+ US/European aerospace and defense suppliers, a recording of a major U.S. defense contractor's internal AI-assistant login screen, and information on AI use at three U.S. national laboratories, with some confirmed compromises among the targets.",
+      "ongoing": "Y",
+      "severity": "critical",
+      "sources": [
+        "therecord.media"
+      ]
+    },
+    {
+      "id": "4",
+      "date": "Dec 21",
+      "date_sort": "2026-12-21",
+      "victim": "60+ hacked companies (incl. Google, Cisco, Adidas, Qantas, Allianz Life, Workday, Chanel, TransUnion) and BreachForums",
+      "industry": "Multiple sectors",
+      "attacker": "Criminal gang — data extortion",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "ShinyHunters members hacked companies via credential theft and IT-support voice-phishing (including Salesforce and Salesloft Drift integrations), then extorted victims and sold stolen data through the BreachForums marketplace the group operated.",
+      "impact": "DOJ unsealed an indictment against two alleged French founders of ShinyHunters/BreachForums for hacking over 60 companies (2020-2021) and extorting at least 30 victims for more than $30 million (2023-2025). Separately, Dutch prosecutors say the group's more recent alleged leader plotted to murder one of the French suspects and a Google security researcher tracking the group.",
+      "ongoing": "Y",
+      "severity": "high",
+      "sources": [
+        "justice.gov",
+        "krebsonsecurity.com"
+      ]
+    },
+    {
+      "id": "5",
+      "date": "Dec 21",
+      "date_sort": "2026-12-21",
       "victim": "Unnamed internet service provider",
       "industry": "Telecommunications",
       "attacker": "Unknown — criminal likely",
       "attacker_origin": "unknown",
       "motivation": "Unclear",
-      "vector": "A threat actor used an AI-driven agentic offensive framework (CyberStrikeAI) to compromise a publicly accessible custom PHP application, gaining command execution on an initial Linux server.",
-      "impact": "Within about seven minutes the attacker harvested database credentials and subscriber records, and within 13 minutes had spread webshells to three peer servers; the operator later swapped the CyberStrikeAI console for a rebranded, modified version of the ARTEX framework on the same infrastructure.",
+      "vector": "A threat actor exploited a publicly accessible custom PHP application to gain command execution on an initial Linux server, using infrastructure linked to the CyberStrikeAI agentic offensive framework.",
+      "impact": "Within about seven minutes the attacker harvested database credentials and subscriber records, and within 13 minutes had spread web shells to three peer servers; the operator later replaced the CyberStrikeAI console with a rebranded, modified version of the ARTEX framework on the same infrastructure.",
       "ongoing": "N",
       "severity": "high",
       "sources": [
@@ -58,101 +91,16 @@
       ]
     },
     {
-      "id": "4",
-      "date": "Dec 20",
-      "date_sort": "2026-12-20",
-      "victim": "Eurostar (and peer European/Asian transportation operators)",
-      "industry": "Transportation",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Unclear",
-      "vector": "Unauthorized activity was detected in an application supplied by a third-party software provider used by Eurostar's operational teams.",
-      "impact": "Customer names, emails and December travel/booking details were potentially exposed (no payment, passport or password data). The disclosure follows a wave of similar third-party-linked breaches this month at Renfe, LOT Polish Airlines, Apexx Global (affecting Ryanair, Jet2 and Virgin Atlantic), Wizz Air and Amadeus IT Group, though no confirmed link between the incidents has been established.",
-      "ongoing": "Y",
-      "severity": "medium",
-      "sources": [
-        "therecord.media"
-      ]
-    },
-    {
-      "id": "5",
-      "date": "Dec 20",
-      "date_sort": "2026-12-20",
-      "victim": "Libya Telecom and Technology (LTT)",
-      "industry": "Telecommunications / Government",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Disruption",
-      "vector": "Attackers targeted servers operated by LTT, Libya's state-owned telecom and internet/hosting provider.",
-      "impact": "The attack disrupted access to several Libyan government websites. Libya's national CERT and LTT staff are working to contain it and restore services; officials are investigating whether it is linked to a separate civil-registry identity-document fraud scheme.",
-      "ongoing": "Y",
-      "severity": "medium",
-      "sources": [
-        "therecord.media"
-      ]
-    },
-    {
       "id": "6",
-      "date": "Dec 18",
-      "date_sort": "2026-12-18",
-      "victim": "Multinational infrastructure services firm and a North American healthcare organization",
-      "industry": "Multiple / Financial services, Healthcare, Technology, Manufacturing, Legal",
-      "attacker": "Criminal gang — data extortion",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Criminal clusters affiliated with the online 'Com' cybercrime ecosystem stole OAuth tokens via adversary-in-the-middle phishing and harvested credentials with a malicious browser extension, then abused legitimate cloud/SaaS admin privileges to move laterally.",
-      "impact": "Attackers exfiltrated sensitive data at scale from cloud content repositories (SharePoint/OneDrive and healthcare systems) to support multimillion-dollar extortion demands without deploying ransomware. Unit 42 says these Com-affiliated clusters targeted financial services, healthcare, high-tech, manufacturing and legal-sector victims throughout 2026.",
-      "ongoing": "Y",
-      "severity": "high",
-      "sources": [
-        "unit42.paloaltonetworks.com"
-      ]
-    },
-    {
-      "id": "7",
-      "date": "Dec 18",
-      "date_sort": "2026-12-18",
-      "victim": "Quest Diagnostics",
-      "industry": "Healthcare / Clinical Diagnostics",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Unclear",
-      "vector": "Hackers breached Quest's Quanum Lab Services Manager system, which customers use to place test orders and retrieve results.",
-      "impact": "Data on 2.45 million people was stolen, including Social Security numbers, test/diagnosis information, health insurance details and contact data. No hacking group has claimed credit; the platform was taken offline for several days in October during the response.",
-      "ongoing": "N",
-      "severity": "high",
-      "sources": [
-        "therecord.media"
-      ]
-    },
-    {
-      "id": "8",
-      "date": "Dec 17",
-      "date_sort": "2026-12-17",
-      "victim": "Blockchain and cryptocurrency company DevOps employees",
-      "industry": "Cryptocurrency / Blockchain",
-      "attacker": "North Korea — state-sponsored, financially motivated",
-      "attacker_origin": "north_korea",
-      "motivation": "Financial",
-      "vector": "North Korean TraderTraitor actors operated a fictitious company, \"CITA Lab,\" posting fake job listings and directly messaging DevOps employees at blockchain and crypto firms with bogus recruiting offers requiring a 'skills test' that meant cloning a malicious Git repository.",
-      "impact": "Cloning and running the staged repository installed malware that let the actors steal credentials, escalate privileges and exfiltrate victim companies' cryptocurrency holdings. The FBI took the campaign's infrastructure offline in October and publicized details in December to help additional victims identify prior compromises.",
-      "ongoing": "N",
-      "severity": "high",
-      "sources": [
-        "ic3.gov"
-      ]
-    },
-    {
-      "id": "9",
-      "date": "Dec 16",
-      "date_sort": "2026-12-16",
+      "date": "Dec 21",
+      "date_sort": "2026-12-21",
       "victim": "Erie Indemnity Company (Erie Insurance)",
       "industry": "Insurance",
       "attacker": "Unknown",
       "attacker_origin": "unknown",
       "motivation": "Unclear",
-      "vector": "An unauthorized third party gained access to Erie's computer network and data.",
-      "impact": "The threat actor accessed and exfiltrated information, including potentially private/confidential data tied to Erie Insurance Exchange policies and claims. The company has activated incident response, engaged law enforcement, and has not yet determined the incident's materiality or full scope.",
+      "vector": "An unauthorized third party gained access to Erie's computer network and data; the specific intrusion method has not been disclosed.",
+      "impact": "The threat actor accessed and exfiltrated data, including potentially private/confidential information tied to Erie Insurance Exchange policies and claims. The company has activated incident response, engaged law enforcement, and has not yet determined the incident's full scope or materiality.",
       "ongoing": "Y",
       "severity": "high",
       "sources": [
@@ -160,96 +108,115 @@
       ]
     },
     {
-      "id": "10",
-      "date": "Dec 15",
-      "date_sort": "2026-12-15",
-      "victim": "DEUTZ engine customers (SerDia software supply chain)",
-      "industry": "Industrial / Manufacturing",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
+      "id": "7",
+      "date": "Dec 21",
+      "date_sort": "2026-12-21",
+      "victim": "Cryptocurrency investors (AuroraEx pig-butchering scam victims)",
+      "industry": "Financial Services — Retail Investors",
+      "attacker": "Criminal gang — cryptocurrency fraud",
+      "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "An AI-assisted supply-chain attack compromised the update infrastructure for SerDia, diagnostic software used with DEUTZ engines.",
-      "impact": "Hundreds of organizations that received the compromised software updates were delivered information-stealing malware.",
-      "ongoing": "N",
+      "vector": "Operators of the AuroraEx crypto/forex investment scam began distributing malicious Android (\"GhostBroker\") and iOS (\"DarkSwordBroker\") apps disguised as a trading app and a free VPN, using local privilege-escalation and sandbox-escape exploits to gain root/elevated access on victim devices.",
+      "impact": "The malware harvests keychain data and targets more than 150 cryptocurrency wallet apps; victims were told installing the app was required to \"recover\" funds after a staged security incident froze withdrawals, escalating a straightforward investment scam into full device compromise.",
+      "ongoing": "Y",
       "severity": "high",
       "sources": [
-        "blog.talosintelligence.com"
+        "darkreading.com"
+      ]
+    },
+    {
+      "id": "8",
+      "date": "Dec 18",
+      "date_sort": "2026-12-18",
+      "victim": "Quest Diagnostics",
+      "industry": "Healthcare — Clinical Diagnostics",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "Hackers breached Quest's Quanum Lab Services Manager system, which customers use to place test orders and retrieve results; the exploitation method has not been disclosed.",
+      "impact": "Data on 2.45 million people was stolen, including Social Security numbers, test/diagnosis information, health insurance details and contact data. No hacking group has claimed credit; the platform was taken offline for several days in October during the response.",
+      "ongoing": "N",
+      "severity": "critical",
+      "sources": [
+        "therecord.media"
+      ]
+    },
+    {
+      "id": "9",
+      "date": "Dec 17",
+      "date_sort": "2026-12-17",
+      "victim": "Ivanti",
+      "industry": "Technology — IT Service Management Software",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "An automated attack using the ARTEX agentic offensive framework abused legitimate functions of Ivanti's ITSM cloud platform, targeting credentials tied to Ivanti's application integrations inside customers' Microsoft Entra ID tenants.",
+      "impact": "Ivanti suspended all ITSM cloud environments with no restoration date set. Stolen credentials were used via Microsoft Graph for reconnaissance, mailbox searches and persistent access in a limited number of customer environments; Microsoft tracks the campaign as Storm-3429.",
+      "ongoing": "Y",
+      "severity": "high",
+      "sources": [
+        "cyberscoop.com",
+        "microsoft.com"
+      ]
+    },
+    {
+      "id": "10",
+      "date": "Dec 9",
+      "date_sort": "2026-12-09",
+      "victim": "Internet-exposed Microsoft IIS/ASP.NET servers worldwide (incl. ~80 US federal/state/local government entities)",
+      "industry": "Multiple / Internet Infrastructure",
+      "attacker": "Criminal gang — ransomware",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "Unauthenticated attackers exploit CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519 in Microsoft IIS/ASP.NET (.NET Framework) via crafted HTTP requests; public proof-of-concept code circulated within hours of Microsoft's Dec. 8 disclosure, and AI-driven agentic offensive frameworks such as ARTEX have since automated scanning and exploitation at scale.",
+      "impact": "Of roughly 1.1 million internet-exposed IIS instances at risk, exploitation attempts number in the hundreds of thousands. Multiple criminal actors deployed web shells, Cobalt Strike, GodPotato, Mimikatz, cryptominers and a self-spreading worm (\"NemesIIS Autohunt\"), and deployed the \"Sorry\" ransomware family against at least one vulnerable Exchange server.",
+      "ongoing": "Y",
+      "severity": "critical",
+      "sources": [
+        "cisa.gov",
+        "blog.talosintelligence.com",
+        "unit42.paloaltonetworks.com",
+        "recordedfuture.com",
+        "dfs.ny.gov",
+        "microsoft.com"
       ]
     },
     {
       "id": "11",
-      "date": "Dec 14",
-      "date_sort": "2026-12-14",
-      "victim": "Healthcare providers and multi-sector organizations (Booba Project ransomware victims)",
-      "industry": "Healthcare / Multi-sector",
-      "attacker": "Criminal gang — ransomware",
+      "date": "Nov 27",
+      "date_sort": "2026-11-27",
+      "victim": "Guitar Center",
+      "industry": "Retail — Musical Instruments",
+      "attacker": "Unknown — criminal likely",
       "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "The group gains initial access via compromised credentials from infostealer logs, exposed RDP, or compromised VPN access, then moves laterally with RDP/WMI before double-extortion encryption (appending a [.booba] file extension).",
-      "impact": "Publicly self-named \"Booba Project,\" the group listed 95-114 claimed victims by Dec. 9, 2026 (roughly 70% in the US), concentrated in healthcare (~30%), plus local government/utilities, education and legal. In one case, ransomware spread from a U.S. water treatment plant into a connected local-government network.",
-      "ongoing": "Y",
+      "vector": "Attackers used an API key embedded in a legacy cloud application to reach an internal search component, then exploited a vulnerability in a publicly reachable legacy server to access and exfiltrate Guitar Center's e-commerce transaction database, including the encryption key protecting payment card numbers.",
+      "impact": "Payment card numbers, names, addresses, emails, phone numbers and card expiration dates for roughly 4.3 million customers (orders placed 2015-2026) were stolen; most of the exposed cards had already expired. No hackers have publicly claimed responsibility.",
+      "ongoing": "N",
       "severity": "high",
       "sources": [
-        "unit42.paloaltonetworks.com"
+        "therecord.media"
       ]
     },
     {
       "id": "12",
-      "date": "Dec 10",
-      "date_sort": "2026-12-10",
-      "victim": "Multiple Australian businesses",
-      "industry": "Multiple sectors",
-      "attacker": "Unknown — criminal likely",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Threat actors impersonate IT support staff over Microsoft Teams, using AI-generated or AI-assisted vishing calls to convince employees to install legitimate remote-access tools.",
-      "impact": "ASD's ACSC reports some incidents progressed from initial contact to data theft in under 10 minutes. The technique relies purely on social engineering rather than a technical vulnerability.",
-      "ongoing": "Y",
-      "severity": "medium",
+      "date": "Nov 14",
+      "date_sort": "2026-11-14",
+      "victim": "1Password",
+      "industry": "Technology — Password Management",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "IP theft",
+      "vector": "A fake recruiter lured a 1Password developer into a bogus \"live coding challenge\"; the downloaded repository carried malware that compromised the developer's personal computer, which was then used to pivot over SSH to a company Linux device with incomplete endpoint security tooling and steal a GitHub OAuth token.",
+      "impact": "The attacker pulled 1Password's source code from internal repositories, pushed malicious code that auto-deployed to a production back-end service, and used it to steal customer names, emails, internal identifiers, account metadata and verification tokens; no vault data or passwords were accessed. 1Password detected and rolled back the compromise the same day.",
+      "ongoing": "N",
+      "severity": "high",
       "sources": [
-        "cyber.gov.au"
+        "darkreading.com"
       ]
     },
     {
       "id": "13",
-      "date": "Dec 9",
-      "date_sort": "2026-12-09",
-      "victim": "Internet-exposed Microsoft IIS/ASP.NET servers worldwide (incl. ~80 US federal/state/local government entities)",
-      "industry": "Multiple / Internet infrastructure",
-      "attacker": "Criminal gang — ransomware",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Unauthenticated attackers exploit CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519 in Microsoft IIS/ASP.NET (.NET Framework) via crafted HTTP requests; public proof-of-concept exploit code circulated within hours of Microsoft's Dec. 8 disclosure.",
-      "impact": "Of roughly 1.1 million internet-exposed IIS instances at risk, exploitation attempts number in the hundreds of thousands. Multiple criminal actors deployed webshells, Cobalt Strike, GodPotato, Mimikatz, cryptominers and a self-spreading worm, and in at least one case deployed 'Sorry' ransomware against a vulnerable Exchange server.",
-      "ongoing": "Y",
-      "severity": "critical",
-      "sources": [
-        "unit42.paloaltonetworks.com",
-        "blog.talosintelligence.com",
-        "microsoft.com",
-        "recordedfuture.com",
-        "cisa.gov"
-      ]
-    },
-    {
-      "id": "14",
-      "date": "Dec 9",
-      "date_sort": "2026-12-09",
-      "victim": "Akira ransomware infrastructure / bulletproof hosting customers",
-      "industry": "Multiple / Cybercrime infrastructure",
-      "attacker": "Criminal gang — ransomware",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "A bulletproof hosting provider allegedly supplied resilient infrastructure to the Akira ransomware operation and other cybercrime groups.",
-      "impact": "A 25-year-old Ukrainian national was arrested in Romania on a Swiss arrest warrant for providing the hosting services, disrupting infrastructure that supported Akira and other ransomware operations.",
-      "ongoing": "N",
-      "severity": "medium",
-      "sources": [
-        "blog.talosintelligence.com"
-      ]
-    },
-    {
-      "id": "15",
       "date": "Oct 29",
       "date_sort": "2026-10-29",
       "victim": "Voya Financial",
@@ -257,7 +224,7 @@
       "attacker": "Unknown",
       "attacker_origin": "unknown",
       "motivation": "Unclear",
-      "vector": "Unauthorized access to two of Voya's online customer/advisor portals.",
+      "vector": "Unauthorized access to two of Voya's online customer/advisor portals; the specific exploitation method has not been disclosed.",
       "impact": "A significant number of financial advisors' personal information was obtained. The incident was promptly contained with no further unauthorized activity, no disruption to operations or customer funds, and no expected material effect; disclosed via 8-K on Dec. 21, 2026.",
       "ongoing": "N",
       "severity": "medium",
