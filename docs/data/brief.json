@@ -1,186 +1,186 @@
 {
-  "generated_at": "2026-12-23T09:04:49.649075+00:00",
+  "generated_at": "2026-12-23T21:04:21.147921+00:00",
   "period_searched": "December 17-23, 2026",
-  "incident_count": 14,
+  "incident_count": 24,
   "incidents": [
     {
       "id": "1",
-      "date": "Dec 22",
-      "date_sort": "2026-12-22",
-      "victim": "~80 U.S. federal, state, and local government agencies; organizations globally running Microsoft IIS/ASP.NET",
-      "industry": "Government / Multiple sectors",
-      "attacker": "Criminal gang — ransomware",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Mass exploitation of a critical pre-authentication RCE flaw in ASP.NET on .NET Framework (CVE-2026-142748, \"NemesIIS\"), weaponized within hours of Microsoft's December 8 patch via a public proof-of-concept.",
-      "impact": "Hundreds of thousands of exploitation attempts deployed web shells, cryptominers, a self-spreading worm, and ransomware, compromising roughly 80 U.S. government entities and stealing ASP.NET machine keys for persistent access.",
+      "date": "Dec 23",
+      "date_sort": "2026-12-23",
+      "victim": "Ivanti (ITSM cloud customers)",
+      "industry": "Technology / IT Service Management",
+      "attacker": "Unknown — AI-driven automated intrusion (tracked by Microsoft as Storm-3429)",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "Attackers used credentials stolen from an Ivanti ITSM customer database to sign in to customers' Microsoft Entra ID application integrations, bypassing MFA via app-only tokens, reportedly using the ARTEX agentic offensive framework.",
+      "impact": "Ivanti suspended all ITSM cloud environments; all commercial customers' shared credentials should be considered compromised. Attackers used Microsoft Graph for reconnaissance and mailbox searches for passwords, secrets and API keys across hundreds of affected customers.",
       "ongoing": "Y",
       "severity": "critical",
       "sources": [
-        "CISA",
-        "NCSC-UK",
-        "NYDFS",
-        "Recorded Future",
-        "Cisco Talos",
-        "CyberScoop"
+        "cyberscoop.com",
+        "risky.biz",
+        "microsoft.com",
+        "dfs.ny.gov"
       ]
     },
     {
       "id": "2",
-      "date": "Dec 22",
-      "date_sort": "2026-12-22",
-      "victim": "Ivanti ITSM customers (credentials and Microsoft Entra ID tenants of multiple organizations)",
-      "industry": "IT / Software services",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Unclear",
-      "vector": "Attacker-held credentials from an exposed Ivanti ITSM database were used to sign in as customers' Entra ID application integrations and automate reconnaissance, using an AI-driven offensive framework.",
-      "impact": "Reconnaissance, mailbox searches, and theft of Azure storage keys and Kubernetes credentials occurred across multiple customer tenants; Ivanti suspended all ITSM cloud environments with no restoration date set.",
+      "date": "Dec 23",
+      "date_sort": "2026-12-23",
+      "victim": "U.S. federal, state and local government agencies and numerous private organizations",
+      "industry": "Government / Multiple sectors",
+      "attacker": "Criminal gangs — ransomware, cryptomining and web-shell operators (multiple actors)",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "Mass exploitation of two Microsoft IIS/ASP.NET flaws (NemesIIS, CVE-2026-142748, and IIS2Bleed, CVE-2026-105519), with some operations using the ARTEX agentic offensive framework and a self-spreading worm to find and infect internet-facing IIS servers.",
+      "impact": "Hundreds of thousands of exploitation attempts have compromised roughly 80 U.S. federal, state and local government entities and numerous private organizations; post-compromise activity includes theft of ASP.NET machine keys and deployment of web shells, cryptominers, Cobalt Strike and ransomware.",
       "ongoing": "Y",
       "severity": "critical",
       "sources": [
-        "CyberScoop",
-        "Microsoft Security Blog"
+        "talosintelligence.com",
+        "recordedfuture.com",
+        "microsoft.com"
       ]
     },
     {
       "id": "3",
-      "date": "Dec 22",
-      "date_sort": "2026-12-22",
-      "victim": "U.S. Postal Service",
-      "industry": "Government / Postal services",
-      "attacker": "Criminal gang — data extortion",
+      "date": "Dec 23",
+      "date_sort": "2026-12-23",
+      "victim": "City of Omaha and Douglas County, Nebraska",
+      "industry": "Government (municipal)",
+      "attacker": "Criminal gang — ransomware (INC)",
       "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "Intrusion into USPS systems detected and contained; method not disclosed.",
-      "impact": "A new extortion group calling itself \"The Cabal\" claimed theft of customer, employee, and financial data and posted a sample online; USPS says the incident is contained with no evidence of enterprise-wide compromise.",
-      "ongoing": "N",
+      "vector": "The INC ransomware gang breached city and county government networks around December 13, taking down internet, phone and police department systems and stealing resident data.",
+      "impact": "Nearly 500,000 Omaha residents and surrounding Douglas County are affected; government services remain limited weeks later, with forms requiring mail or in-person delivery ahead of tax season. INC threatens to leak stolen data within six days if a ransom is not paid.",
+      "ongoing": "Y",
       "severity": "high",
       "sources": [
-        "CyberScoop",
-        "The Record"
+        "therecord.media"
       ]
     },
     {
       "id": "4",
       "date": "Dec 22",
       "date_sort": "2026-12-22",
-      "victim": "HM Revenue & Customs (UK tax agency)",
-      "industry": "Government",
-      "attacker": "Unknown",
+      "victim": "State unemployment insurance systems (Kansas, Missouri, Maryland and 27+ other states)",
+      "industry": "Government (state labor agencies)",
+      "attacker": "Unknown — AI-powered attack on state systems",
       "attacker_origin": "unknown",
       "motivation": "Unclear",
-      "vector": "Exploitation of a six-year-old unpatched Oracle WebLogic Server flaw (CVE-2017-10271) that HMRC had judged an \"acceptable\" risk.",
-      "impact": "Names, addresses, and call records of 8.5 million people were stolen in 2023; HMRC chose not to notify affected individuals, drawing a regulator reprimand and cross-party political criticism this week.",
-      "ongoing": "N",
-      "severity": "high",
+      "vector": "A coordinated, AI-powered attack campaign beginning December 7 targeted unemployment insurance benefit systems across more than 30 U.S. states.",
+      "impact": "Kansas, Missouri and Maryland declared states of emergency after benefit systems went offline; Kansas confirmed theft of Social Security numbers for anyone who filed unemployment claims between July 2018 and December 2026, delaying benefit payments for thousands.",
+      "ongoing": "Y",
+      "severity": "critical",
       "sources": [
-        "The Record"
+        "therecord.media"
       ]
     },
     {
       "id": "5",
-      "date": "Dec 22",
-      "date_sort": "2026-12-22",
-      "victim": "130+ U.S. and European aerospace and defense suppliers (targeting and confirmed compromises)",
-      "industry": "Aerospace & Defense",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Espionage",
-      "vector": "AI agents, built on open-weight models, were used to autonomously identify targets, exploit vulnerabilities, and assess attack success with limited human intervention.",
-      "impact": "Researchers found confirmed compromises alongside extensive targeting data, including a recording of a major U.S. defense contractor's internal AI assistant login screen and intelligence on national laboratory AI use.",
+      "date": "Dec 23",
+      "date_sort": "2026-12-23",
+      "victim": "SyncPress campaign victims (WordPress site admins, visitors and shoppers)",
+      "industry": "E-commerce / Web hosting",
+      "attacker": "Criminal gang — card skimming and credential theft",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "A campaign dubbed 'SyncPress' lures WordPress admins with a fake vulnerability advisory to install credential-stealing malware, then plants malicious plugins that serve ClickFix prompts to visitors and skim payment data from shoppers at checkout.",
+      "impact": "Netskope has observed roughly 1,000 WordPress sites running SyncPress plugins since September, with admin credentials, visitor devices and shopper payment card data all being monetized; the campaign is assessed as largely AI-automated.",
       "ongoing": "Y",
-      "severity": "high",
+      "severity": "medium",
       "sources": [
-        "The Record"
+        "darkreading.com"
       ]
     },
     {
       "id": "6",
       "date": "Dec 22",
       "date_sort": "2026-12-22",
-      "victim": "Guitar Center",
-      "industry": "Retail",
-      "attacker": "Unknown — criminal likely",
+      "victim": "U.S. Postal Service",
+      "industry": "Government (postal/logistics)",
+      "attacker": "Criminal gang — data extortion (The Cabal)",
       "attacker_origin": "criminal",
       "motivation": "Financial",
-      "vector": "An API key embedded in a legacy cloud application let attackers reach an internal search component, then exploit a vulnerability in a public-facing legacy server to access the e-commerce transaction database.",
-      "impact": "Payment card numbers, names, addresses, and other contact data for 4.37 million customers from a decade of online orders were stolen, along with the encryption key needed to unlock card numbers.",
-      "ongoing": "N",
-      "severity": "medium",
+      "vector": "A newly identified data-extortion group calling itself 'The Cabal' claims to have stolen internal USPS databases, following a wave of similar extortion attacks against federal agencies.",
+      "impact": "USPS confirmed and contained a cyberattack after The Cabal listed the agency on its leak site, offering commercial mailer records, verified addresses, staff directories and postage payment data; USPS says holiday operations were not disrupted and found no evidence of a widespread enterprise attack.",
+      "ongoing": "Y",
+      "severity": "high",
       "sources": [
-        "The Record"
+        "cyberscoop.com",
+        "risky.biz"
       ]
     },
     {
       "id": "7",
-      "date": "Dec 21",
-      "date_sort": "2026-12-21",
-      "victim": "60+ companies targeted since 2020, including Snowflake and Salesforce customers",
-      "industry": "Multiple sectors",
-      "attacker": "Criminal gang — data extortion",
-      "attacker_origin": "criminal",
-      "motivation": "Financial",
-      "vector": "Credential theft, social engineering, and voice-phishing campaigns against cloud platforms to steal and ransom company data.",
-      "impact": "DOJ unsealed an indictment against two alleged founders of the ShinyHunters hacking group and BreachForums marketplace; the group's alleged leader separately faces murder-for-hire charges in the Netherlands for plotting to kill a suspect and a security researcher.",
+      "date": "Dec 22",
+      "date_sort": "2026-12-22",
+      "victim": "Carnegie Mellon University and Duke University (also Iowa State University)",
+      "industry": "Education",
+      "attacker": "Unknown — AI-assisted attackers",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "Rapidly moving, AI-assisted intrusion attempts hit both universities' internet-facing systems; Duke also saw incidents affecting its GitLab instance, Duke Stores, Fuqua School of Business and Trinity College systems.",
+      "impact": "Carnegie Mellon disabled remote access and moved to a 'default-protect' posture, confirming no evidence of data exfiltration; Duke accelerated a planned 'default deny' network policy after a sharp rise in incident frequency, disrupting many legitimate connections.",
       "ongoing": "N",
-      "severity": "high",
+      "severity": "medium",
       "sources": [
-        "Dark Reading",
-        "DOJ",
-        "Krebs on Security"
+        "darkreading.com",
+        "risky.biz"
       ]
     },
     {
       "id": "8",
-      "date": "Dec 21",
-      "date_sort": "2026-12-21",
-      "victim": "Individuals targeted in a sophisticated spyware attack",
-      "industry": "Multiple sectors",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
+      "date": "Dec 22",
+      "date_sort": "2026-12-22",
+      "victim": "More than 130 U.S. and European aerospace and defense suppliers (including a major U.S. defense contractor and three national laboratories)",
+      "industry": "Aerospace & Defense",
+      "attacker": "China — state-suspected espionage group",
+      "attacker_origin": "china",
       "motivation": "Espionage",
-      "vector": "A maliciously crafted SQLite database processed during an iOS device backup (CVE-2026-145459) triggered arbitrary code execution.",
-      "impact": "Apple patched a zero-day it said may have been exploited in an extremely sophisticated attack against specific targeted individuals; the flaw was reported by a researcher at the Citizen Lab, which studies mercenary spyware.",
-      "ongoing": "N",
-      "severity": "high",
+      "vector": "A suspected operator or closely linked group used two AI-powered offensive frameworks (Hermes and a variant of ARTEX, built on Chinese and xAI models) to autonomously identify targets, exploit vulnerabilities and assess compromise across the aerospace and defense supply chain.",
+      "impact": "Researchers found four exposed servers with nearly 30,000 files including a target list of 130+ suppliers, a recording of a defense contractor's internal AI assistant login screen, and intelligence on AI use at three U.S. national laboratories; some targets show confirmed compromise.",
+      "ongoing": "Y",
+      "severity": "critical",
       "sources": [
-        "CyberScoop",
-        "SANS ISC"
+        "therecord.media"
       ]
     },
     {
       "id": "9",
       "date": "Dec 21",
       "date_sort": "2026-12-21",
-      "victim": "Erie Indemnity Company",
-      "industry": "Insurance",
-      "attacker": "Unknown",
+      "victim": "Unnamed internet service provider",
+      "industry": "Telecommunications",
+      "attacker": "Unknown — AI-assisted intrusion (CyberStrikeAI-linked infrastructure)",
       "attacker_origin": "unknown",
       "motivation": "Unclear",
-      "vector": "Unauthorized third-party access to the company's computer network.",
-      "impact": "Information related to Erie Insurance Exchange policies and claims, some of it private or confidential, was accessed and exfiltrated; the investigation is ongoing and full scope is not yet known.",
-      "ongoing": "Y",
-      "severity": "medium",
+      "vector": "A threat actor exploited a publicly accessible custom PHP application to gain an initial Linux server foothold, then used infrastructure linked to the CyberStrikeAI penetration-testing framework to collect credentials and expand access.",
+      "impact": "Within 13 minutes of the first observed command, the operator uploaded web shells to three additional servers while harvesting database credentials and subscriber records; the operator later swapped the console for 'Hounded,' a rebranded version of ARTEX.",
+      "ongoing": "N",
+      "severity": "high",
       "sources": [
-        "SEC"
+        "microsoft.com",
+        "cyberscoop.com"
       ]
     },
     {
       "id": "10",
       "date": "Dec 21",
       "date_sort": "2026-12-21",
-      "victim": "Voya Financial",
-      "industry": "Financial services",
-      "attacker": "Unknown",
-      "attacker_origin": "unknown",
-      "motivation": "Unclear",
-      "vector": "Unauthorized access to two online customer portals, identified October 29, 2026.",
-      "impact": "Personal information of a significant number of financial advisors was obtained; the company says customer funds and operations were never affected.",
-      "ongoing": "N",
-      "severity": "medium",
+      "victim": "Over 60 companies breached 2020-2021; at least 30 extortion victims 2023-2025 (ShinyHunters campaign)",
+      "industry": "Multiple sectors",
+      "attacker": "Criminal gang — data extortion (ShinyHunters)",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "DOJ unsealed an indictment against two alleged ShinyHunters founders and BreachForums operators for a years-long campaign of corporate data theft and extortion; separately, the group's alleged recent leader faces murder-for-hire charges in the Netherlands tied to the investigation.",
+      "impact": "El Mainy allegedly extorted more than $30 million from at least 30 victims between 2023-2025; experts note ShinyHunters has continued operating as a brand despite the arrests, with ransomware incidents reported up 38% in Q3 2026.",
+      "ongoing": "Y",
+      "severity": "high",
       "sources": [
-        "SEC"
+        "justice.gov",
+        "krebsonsecurity.com",
+        "darkreading.com"
       ]
     },
     {
@@ -188,67 +188,238 @@
       "date": "Dec 21",
       "date_sort": "2026-12-21",
       "victim": "1Password",
-      "industry": "Software / Cybersecurity",
-      "attacker": "Unknown",
+      "industry": "Technology (password management)",
+      "attacker": "Unknown — criminal likely (fake job-interview social engineering)",
       "attacker_origin": "unknown",
       "motivation": "IP theft",
-      "vector": "A fake recruiter lured a developer into a bogus \"live coding challenge\" repository that contained malware, which pivoted from the developer's personal device into the corporate network via an established SSH connection.",
-      "impact": "The threat actor stole source code and limited customer data (names, emails, account metadata) after compromising CI/CD and pushing malicious code to a production service; no vault data or passwords were exposed.",
+      "vector": "A threat actor posing as a recruiter lured a 1Password developer into a fake 'live coding challenge' on a personal device, which delivered malware that pivoted via SSH to a company Linux laptop lacking full endpoint protection, then on to the developer's GitHub CLI token.",
+      "impact": "The attacker downloaded 1Password source code and pushed malicious code that was deployed to a production backend service, exfiltrating customer names, emails, internal identifiers, account metadata and verification tokens; no vault data or passwords were accessed.",
       "ongoing": "N",
-      "severity": "medium",
+      "severity": "high",
       "sources": [
-        "Dark Reading"
+        "darkreading.com",
+        "risky.biz"
       ]
     },
     {
       "id": "12",
-      "date": "Dec 21",
-      "date_sort": "2026-12-21",
-      "victim": "Cryptocurrency investors lured by the AuroraEx investment platform",
-      "industry": "Financial services / Consumer",
-      "attacker": "Criminal gang — financial fraud",
-      "attacker_origin": "criminal",
+      "date": "Dec 17",
+      "date_sort": "2026-12-17",
+      "victim": "Blockchain and cryptocurrency company DevOps employees",
+      "industry": "Cryptocurrency / Blockchain",
+      "attacker": "North Korea — state-sponsored, financially motivated (TraderTraitor)",
+      "attacker_origin": "north_korea",
       "motivation": "Financial",
-      "vector": "A fraudulent crypto investment platform distributed previously undocumented iOS and Android malware disguised as a VPN app and legitimate remote-access tools, exploiting known OS vulnerabilities to gain device control.",
-      "impact": "The pig-butchering scheme escalated from fund-withdrawal fraud to full device compromise, stealing cryptocurrency and keychain data from more than 150 wallet apps on victims' devices.",
-      "ongoing": "Y",
-      "severity": "medium",
+      "vector": "North Korean TraderTraitor actors ran a fake company, 'CITA Lab,' posting job listings and contacting developers via LinkedIn and Maimai with fraudulent interviews requiring candidates to clone a malware-laced Git repository as a 'skills test.'",
+      "impact": "Victims' credentials were stolen and privileges escalated to exfiltrate cryptocurrency holdings; the FBI publicized the campaign after taking associated infrastructure offline in October and notifying known compromised companies.",
+      "ongoing": "N",
+      "severity": "high",
       "sources": [
-        "Dark Reading"
+        "ic3.gov"
       ]
     },
     {
       "id": "13",
-      "date": "Dec 18",
-      "date_sort": "2026-12-18",
-      "victim": "Quest Diagnostics",
-      "industry": "Healthcare",
+      "date": "Dec 22",
+      "date_sort": "2026-12-22",
+      "victim": "Guitar Center",
+      "industry": "Retail",
       "attacker": "Unknown — criminal likely",
-      "attacker_origin": "criminal",
+      "attacker_origin": "unknown",
       "motivation": "Financial",
-      "vector": "Unauthorized access to the Quanum Lab Services Manager system used by customers to place test orders and retrieve results.",
-      "impact": "Sensitive data on 2.45 million patients was stolen, including Social Security numbers, test and diagnosis information, health insurance details, and contact data.",
+      "vector": "Attackers used an API key embedded in a legacy cloud application to reach an internal search component, then exploited a vulnerability in a publicly reachable legacy server to access and exfiltrate the e-commerce transaction database, including an encryption key protecting stored card numbers.",
+      "impact": "More than 4.3 million customers who ordered online between 2015 and November 27, 2026 had payment card numbers, names, addresses, emails and phone numbers stolen; most affected cards had already expired.",
       "ongoing": "N",
       "severity": "high",
       "sources": [
-        "The Record"
+        "therecord.media"
       ]
     },
     {
       "id": "14",
-      "date": "Dec 17",
-      "date_sort": "2026-12-17",
-      "victim": "DevOps employees at blockchain and cryptocurrency companies",
-      "industry": "Cryptocurrency / Blockchain",
-      "attacker": "North Korea — state-sponsored, financially motivated",
-      "attacker_origin": "north_korea",
-      "motivation": "Financial",
-      "vector": "A fictitious company, \"CITA Lab,\" lured DevOps employees into fraudulent job interviews and \"code review tests\" that required cloning a malware-laden Git repository.",
-      "impact": "North Korean TraderTraitor actors stole credentials and cryptocurrency holdings from compromised victim companies before the FBI took the campaign's infrastructure offline in October 2026.",
+      "date": "2023 breach, disclosed Dec 22",
+      "date_sort": "2026-12-22",
+      "victim": "HM Revenue & Customs (UK)",
+      "industry": "Government (tax authority)",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "Hackers exploited a six-year-old, unpatched Oracle WebLogic vulnerability (CVE-2017-10271) that HMRC had judged an 'acceptable risk' while planning a data center migration, breaching servers undetected for months in 2023.",
+      "impact": "Names, addresses and call records of 8.5 million people were stolen; HMRC chose not to notify affected individuals, drawing a UK data-protection regulator reprimand and cross-party accusations of a cover-up this week.",
       "ongoing": "N",
       "severity": "high",
       "sources": [
-        "IC3 / FBI"
+        "therecord.media"
+      ]
+    },
+    {
+      "id": "15",
+      "date": "Dec 23",
+      "date_sort": "2026-12-23",
+      "victim": "Fidelity International (UK personal investing customers)",
+      "industry": "Financial Services",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "An unauthorized third party obtained customer data through a platform Fidelity uses to email its customers; the specific platform and access method were not disclosed.",
+      "impact": "Names, email addresses, dates of birth and postcodes of UK personal investing customers were exposed; Fidelity says investment systems and customer funds were not affected. It is the third major UK investment platform breach disclosed this month, after Hargreaves Lansdown and AJ Bell.",
+      "ongoing": "N",
+      "severity": "medium",
+      "sources": [
+        "therecord.media"
+      ]
+    },
+    {
+      "id": "16",
+      "date": "Dec 16",
+      "date_sort": "2026-12-16",
+      "victim": "Erie Indemnity Company",
+      "industry": "Insurance",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "Erie disclosed unauthorized activity on its computer network; the company has not detailed the initial access method as its investigation continues.",
+      "impact": "An unauthorized third party accessed and exfiltrated information related to Erie Insurance Exchange's and its subsidiaries' insurance policies and claims, some of which may be private or confidential; full scope and materiality are still being assessed.",
+      "ongoing": "Y",
+      "severity": "high",
+      "sources": [
+        "sec.gov"
+      ]
+    },
+    {
+      "id": "17",
+      "date": "Oct 29, disclosed Dec 21",
+      "date_sort": "2026-12-21",
+      "victim": "Voya Financial",
+      "industry": "Financial Services",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "An unauthorized party gained access to two Voya online portals; the incident was promptly contained and did not disrupt operations or customer account access.",
+      "impact": "Personal information of a significant number of financial advisors was obtained; Voya is notifying affected individuals, making required state regulatory notifications, and offering credit monitoring. Customer funds were not affected.",
+      "ongoing": "N",
+      "severity": "medium",
+      "sources": [
+        "sec.gov"
+      ]
+    },
+    {
+      "id": "18",
+      "date": "Dec 21",
+      "date_sort": "2026-12-21",
+      "victim": "Waton Securities International Limited (Hong Kong)",
+      "industry": "Financial Services (securities)",
+      "attacker": "Criminal gang — payment fraud",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "An attacker gained unauthorized access to administrative functions of WSI's payment system and submitted unauthorized payment instructions from a client-money account, including a transfer of HKD 10 million.",
+      "impact": "WSI contained the access, restricted administrative functions to company IPs, suspended automated payments, and recovered the full HKD 10 million from the recipient bank; the investigation into full scope and any customer data exposure continues.",
+      "ongoing": "N",
+      "severity": "medium",
+      "sources": [
+        "sec.gov"
+      ]
+    },
+    {
+      "id": "19",
+      "date": "Sep 2024 breach, settled Dec 23",
+      "date_sort": "2026-12-23",
+      "victim": "MoneyGram Payment Services",
+      "industry": "Financial Services (money transfer)",
+      "attacker": "Criminal gang — social engineering fraud",
+      "attacker_origin": "criminal",
+      "motivation": "Financial",
+      "vector": "A threat actor impersonated MoneyGram employees to socially engineer the company's third-party IT Help Desk into resetting passwords and MFA credentials for multiple employee accounts.",
+      "impact": "The attacker gained widespread access across MoneyGram's network and exfiltrated New Yorkers' nonpublic information, including Social Security numbers. NYDFS fined MoneyGram $5 million for deficient MFA reset procedures and inadequate third-party vendor oversight.",
+      "ongoing": "N",
+      "severity": "high",
+      "sources": [
+        "dfs.ny.gov"
+      ]
+    },
+    {
+      "id": "20",
+      "date": "Dec 22",
+      "date_sort": "2026-12-22",
+      "victim": "Konami customers",
+      "industry": "Gaming / Entertainment",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "Details of the intrusion method have not been disclosed by Konami.",
+      "impact": "Personal information of more than 2.2 million customers was stolen in the breach.",
+      "ongoing": "N",
+      "severity": "medium",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "21",
+      "date": "Dec 22",
+      "date_sort": "2026-12-22",
+      "victim": "Coinbase (via AU10TIX)",
+      "industry": "Cryptocurrency / Financial Services",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "Coinbase was affected through a breach of its third-party identity verification vendor, AU10TIX.",
+      "impact": "Coinbase joins a growing list of companies affected by the AU10TIX breach, which may have exposed customer identity verification data.",
+      "ongoing": "N",
+      "severity": "medium",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "22",
+      "date": "Dec 22",
+      "date_sort": "2026-12-22",
+      "victim": "Sompo (insurance customers)",
+      "industry": "Insurance",
+      "attacker": "Unknown — criminal likely",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "A third party gained unauthorized access to a contractor's survey system used by Sompo.",
+      "impact": "Up to 27.57 million customer records were stolen and leaked, one of the larger insurance-sector breaches disclosed this year.",
+      "ongoing": "N",
+      "severity": "high",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "23",
+      "date": "Dec 23",
+      "date_sort": "2026-12-23",
+      "victim": "Australia Department of Home Affairs",
+      "industry": "Government",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "Details have not yet been disclosed; the department says the incident affected 'non-core online services.'",
+      "impact": "Australia's Department of Home Affairs is investigating a cybersecurity incident; scope and data impact are not yet public.",
+      "ongoing": "Y",
+      "severity": "medium",
+      "sources": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "24",
+      "date": "Dec 22",
+      "date_sort": "2026-12-22",
+      "victim": "World Wide Web Consortium (W3C)",
+      "industry": "Technology / Standards body",
+      "attacker": "Unknown",
+      "attacker_origin": "unknown",
+      "motivation": "Unclear",
+      "vector": "A threat actor gained access to W3C's internal network through an undisclosed method.",
+      "impact": "W3C detected the intrusion and cut off the attacker's access on the same day, limiting impact; the organization disclosed the breach publicly.",
+      "ongoing": "N",
+      "severity": "low",
+      "sources": [
+        "risky.biz"
       ]
     }
   ]
